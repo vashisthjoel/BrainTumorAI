@@ -1,0 +1,4352 @@
+{
+  "metadata": {
+    "title": "BrainTumorAI Final Independent External Validation Benchmark",
+    "timestamp": "2026-08-24T08:00:12.638960",
+    "v1_checkpoint": "/mnt/d/PROJECTS/BRAINTUMORCLASSIFICATION2026/saved_models/convnext_tiny_brain_tumor_gpu.keras",
+    "v2_checkpoint": "/mnt/d/PROJECTS/BRAINTUMORCLASSIFICATION2026/brain_tumor_ai_v2/models/multimodal/v2_best.keras",
+    "dataset_a_count": 40,
+    "dataset_b_count": 40
+  },
+  "dataset_a_tcia_ucsf": {
+    "v1": {
+      "accuracy": 0.85,
+      "balanced_accuracy": 0.85,
+      "macro_precision": 0.8831,
+      "macro_recall": 0.85,
+      "macro_f1": 0.8274,
+      "per_class_recall": {
+        "glioma": 1.0,
+        "meningioma": 0.4,
+        "notumor": 1.0,
+        "pituitary": 1.0
+      },
+      "per_class_precision": {
+        "glioma": 0.9091,
+        "meningioma": 1.0,
+        "notumor": 0.7143,
+        "pituitary": 0.9091
+      },
+      "per_class_f1": {
+        "glioma": 0.9524,
+        "meningioma": 0.5714,
+        "notumor": 0.8333,
+        "pituitary": 0.9524
+      },
+      "per_class_support": {
+        "glioma": 10,
+        "meningioma": 10,
+        "notumor": 10,
+        "pituitary": 10
+      },
+      "tumor_sensitivity": 0.8667,
+      "tumor_false_negatives": 4,
+      "actual_tumor_count": 30,
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          4,
+          4,
+          1
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          10
+        ]
+      ],
+      "mean_confidence": 0.8024
+    },
+    "v2": {
+      "accuracy": 0.95,
+      "balanced_accuracy": 0.95,
+      "macro_precision": 0.9523,
+      "macro_recall": 0.95,
+      "macro_f1": 0.9499,
+      "per_class_recall": {
+        "glioma": 1.0,
+        "meningioma": 0.9,
+        "notumor": 1.0,
+        "pituitary": 0.9
+      },
+      "per_class_precision": {
+        "glioma": 1.0,
+        "meningioma": 0.9,
+        "notumor": 0.9091,
+        "pituitary": 1.0
+      },
+      "per_class_f1": {
+        "glioma": 1.0,
+        "meningioma": 0.9,
+        "notumor": 0.9524,
+        "pituitary": 0.9474
+      },
+      "per_class_support": {
+        "glioma": 10,
+        "meningioma": 10,
+        "notumor": 10,
+        "pituitary": 10
+      },
+      "tumor_sensitivity": 0.9667,
+      "tumor_false_negatives": 1,
+      "actual_tumor_count": 30,
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          9
+        ]
+      ],
+      "mean_confidence": 0.9531,
+      "mean_entropy": 0.1388,
+      "uncertainty_flag_rate": 0.1,
+      "domain_shift_flag_rate": 0.05,
+      "mean_lesion_pixels_tumor": 21211.0,
+      "tumor_mask_detected_rate": 1.0
+    },
+    "records": [
+      {
+        "filename": "TCIA-UCSF-P001_glioma_T1CE.jpg",
+        "ground_truth": "glioma",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.688,
+        "v1_probabilities": {
+          "glioma": 0.6880446076393127,
+          "meningioma": 0.22559328377246857,
+          "notumor": 0.016172055155038834,
+          "pituitary": 0.07019002735614777
+        },
+        "v1_raw_probs": [
+          0.6880446076393127,
+          0.22559328377246857,
+          0.016172055155038834,
+          0.07019002735614777
+        ],
+        "v1_latency_ms": 3596.13,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9908,
+        "v2_probabilities": {
+          "glioma": 0.9907639622688293,
+          "meningioma": 0.006830193568021059,
+          "notumor": 0.00043855307740159333,
+          "pituitary": 0.00196725782006979
+        },
+        "v2_raw_probs": [
+          0.9907639622688293,
+          0.006830193568021059,
+          0.00043855307740159333,
+          0.00196725782006979
+        ],
+        "v2_latency_ms": 1598.42,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 19427,
+          "lesion_area_percentage": 38.72
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0589,
+          "margin": 0.9839,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 28.27,
+          "std_intensity": 39.99
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P002_glioma_T1CE.jpg",
+        "ground_truth": "glioma",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.4979,
+        "v1_probabilities": {
+          "glioma": 0.49791476130485535,
+          "meningioma": 0.04216062277555466,
+          "notumor": 0.024592649191617966,
+          "pituitary": 0.43533197045326233
+        },
+        "v1_raw_probs": [
+          0.49791476130485535,
+          0.04216062277555466,
+          0.024592649191617966,
+          0.43533197045326233
+        ],
+        "v1_latency_ms": 3596.13,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9932,
+        "v2_probabilities": {
+          "glioma": 0.9932020306587219,
+          "meningioma": 0.0012764487182721496,
+          "notumor": 0.0002542465808801353,
+          "pituitary": 0.005267315078526735
+        },
+        "v2_raw_probs": [
+          0.9932020306587219,
+          0.0012764487182721496,
+          0.0002542465808801353,
+          0.005267315078526735
+        ],
+        "v2_latency_ms": 1598.42,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 20209,
+          "lesion_area_percentage": 40.28
+        },
+        "v2_uncertainty": {
+          "entropy": 0.045,
+          "margin": 0.9879,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 26.4,
+          "std_intensity": 34.36
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P003_glioma_T1CE.jpg",
+        "ground_truth": "glioma",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.849,
+        "v1_probabilities": {
+          "glioma": 0.8490003943443298,
+          "meningioma": 0.06786690652370453,
+          "notumor": 0.00012149126268923283,
+          "pituitary": 0.08301111310720444
+        },
+        "v1_raw_probs": [
+          0.8490003943443298,
+          0.06786690652370453,
+          0.00012149126268923283,
+          0.08301111310720444
+        ],
+        "v1_latency_ms": 3596.13,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9924,
+        "v2_probabilities": {
+          "glioma": 0.9923835396766663,
+          "meningioma": 0.005151558667421341,
+          "notumor": 5.019164382247254e-05,
+          "pituitary": 0.0024147010408341885
+        },
+        "v2_raw_probs": [
+          0.9923835396766663,
+          0.005151558667421341,
+          5.019164382247254e-05,
+          0.0024147010408341885
+        ],
+        "v2_latency_ms": 1598.42,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 23478,
+          "lesion_area_percentage": 46.79
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0498,
+          "margin": 0.9872,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 33.53,
+          "std_intensity": 37.03
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P004_glioma_T1CE.jpg",
+        "ground_truth": "glioma",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.968,
+        "v1_probabilities": {
+          "glioma": 0.9679931402206421,
+          "meningioma": 0.02067437767982483,
+          "notumor": 0.0030400778632611036,
+          "pituitary": 0.008292444981634617
+        },
+        "v1_raw_probs": [
+          0.9679931402206421,
+          0.02067437767982483,
+          0.0030400778632611036,
+          0.008292444981634617
+        ],
+        "v1_latency_ms": 3596.13,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9971,
+        "v2_probabilities": {
+          "glioma": 0.9971333742141724,
+          "meningioma": 0.0027350452728569508,
+          "notumor": 7.636687223566696e-05,
+          "pituitary": 5.526885433937423e-05
+        },
+        "v2_raw_probs": [
+          0.9971333742141724,
+          0.0027350452728569508,
+          7.636687223566696e-05,
+          5.526885433937423e-05
+        ],
+        "v2_latency_ms": 1598.42,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 15506,
+          "lesion_area_percentage": 30.9
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0203,
+          "margin": 0.9944,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 26.84,
+          "std_intensity": 34.04
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P005_glioma_T1CE.jpg",
+        "ground_truth": "glioma",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.9899,
+        "v1_probabilities": {
+          "glioma": 0.989919900894165,
+          "meningioma": 0.0060482146218419075,
+          "notumor": 6.157135794637725e-05,
+          "pituitary": 0.0039702290669083595
+        },
+        "v1_raw_probs": [
+          0.989919900894165,
+          0.0060482146218419075,
+          6.157135794637725e-05,
+          0.0039702290669083595
+        ],
+        "v1_latency_ms": 28.81,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9994,
+        "v2_probabilities": {
+          "glioma": 0.9994412064552307,
+          "meningioma": 0.0004026146198157221,
+          "notumor": 2.385020343353972e-05,
+          "pituitary": 0.0001323634060099721
+        },
+        "v2_raw_probs": [
+          0.9994412064552307,
+          0.0004026146198157221,
+          2.385020343353972e-05,
+          0.0001323634060099721
+        ],
+        "v2_latency_ms": 33.58,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 22705,
+          "lesion_area_percentage": 45.25
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0051,
+          "margin": 0.999,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 30.79,
+          "std_intensity": 37.41
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P006_glioma_T1CE.jpg",
+        "ground_truth": "glioma",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.8129,
+        "v1_probabilities": {
+          "glioma": 0.812872052192688,
+          "meningioma": 0.11942391097545624,
+          "notumor": 0.06588335335254669,
+          "pituitary": 0.0018206791719421744
+        },
+        "v1_raw_probs": [
+          0.812872052192688,
+          0.11942391097545624,
+          0.06588335335254669,
+          0.0018206791719421744
+        ],
+        "v1_latency_ms": 28.81,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9986,
+        "v2_probabilities": {
+          "glioma": 0.998596727848053,
+          "meningioma": 0.0009465953917242587,
+          "notumor": 0.00041567045263946056,
+          "pituitary": 4.0969036490423605e-05
+        },
+        "v2_raw_probs": [
+          0.998596727848053,
+          0.0009465953917242587,
+          0.00041567045263946056,
+          4.0969036490423605e-05
+        ],
+        "v2_latency_ms": 33.58,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 13146,
+          "lesion_area_percentage": 26.2
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0116,
+          "margin": 0.9977,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 18.21,
+          "std_intensity": 30.17
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P007_glioma_T1CE.jpg",
+        "ground_truth": "glioma",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.3937,
+        "v1_probabilities": {
+          "glioma": 0.39371806383132935,
+          "meningioma": 0.34279483556747437,
+          "notumor": 0.2060745656490326,
+          "pituitary": 0.0574125312268734
+        },
+        "v1_raw_probs": [
+          0.39371806383132935,
+          0.34279483556747437,
+          0.2060745656490326,
+          0.0574125312268734
+        ],
+        "v1_latency_ms": 28.81,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9158,
+        "v2_probabilities": {
+          "glioma": 0.9157776832580566,
+          "meningioma": 0.08225182443857193,
+          "notumor": 0.001775892567820847,
+          "pituitary": 0.0001945697149494663
+        },
+        "v2_raw_probs": [
+          0.9157776832580566,
+          0.08225182443857193,
+          0.001775892567820847,
+          0.0001945697149494663
+        ],
+        "v2_latency_ms": 33.58,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 13045,
+          "lesion_area_percentage": 26.0
+        },
+        "v2_uncertainty": {
+          "entropy": 0.2989,
+          "margin": 0.8335,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 28.22,
+          "std_intensity": 33.41
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P008_glioma_T1CE.jpg",
+        "ground_truth": "glioma",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.7022,
+        "v1_probabilities": {
+          "glioma": 0.7022038698196411,
+          "meningioma": 0.262594997882843,
+          "notumor": 0.006011843215674162,
+          "pituitary": 0.0291893407702446
+        },
+        "v1_raw_probs": [
+          0.7022038698196411,
+          0.262594997882843,
+          0.006011843215674162,
+          0.0291893407702446
+        ],
+        "v1_latency_ms": 28.81,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.8903,
+        "v2_probabilities": {
+          "glioma": 0.8902921080589294,
+          "meningioma": 0.10905618220567703,
+          "notumor": 0.00031709918403066695,
+          "pituitary": 0.0003347003075759858
+        },
+        "v2_raw_probs": [
+          0.8902921080589294,
+          0.10905618220567703,
+          0.00031709918403066695,
+          0.0003347003075759858
+        ],
+        "v2_latency_ms": 33.58,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 21069,
+          "lesion_area_percentage": 41.99
+        },
+        "v2_uncertainty": {
+          "entropy": 0.3503,
+          "margin": 0.7812,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 41.41,
+          "std_intensity": 48.02
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P009_glioma_T1CE.jpg",
+        "ground_truth": "glioma",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.5585,
+        "v1_probabilities": {
+          "glioma": 0.558476448059082,
+          "meningioma": 0.07730721682310104,
+          "notumor": 0.01628834195435047,
+          "pituitary": 0.347927987575531
+        },
+        "v1_raw_probs": [
+          0.558476448059082,
+          0.07730721682310104,
+          0.01628834195435047,
+          0.347927987575531
+        ],
+        "v1_latency_ms": 18.59,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9927,
+        "v2_probabilities": {
+          "glioma": 0.9927062392234802,
+          "meningioma": 0.005585149861872196,
+          "notumor": 0.00011122680734843016,
+          "pituitary": 0.0015973544213920832
+        },
+        "v2_raw_probs": [
+          0.9927062392234802,
+          0.005585149861872196,
+          0.00011122680734843016,
+          0.0015973544213920832
+        ],
+        "v2_latency_ms": 29.94,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 21538,
+          "lesion_area_percentage": 42.92
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0475,
+          "margin": 0.9871,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 29.99,
+          "std_intensity": 36.62
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P010_glioma_T1CE.jpg",
+        "ground_truth": "glioma",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.9776,
+        "v1_probabilities": {
+          "glioma": 0.9776281714439392,
+          "meningioma": 0.015931587666273117,
+          "notumor": 0.0009364670258946717,
+          "pituitary": 0.005503788590431213
+        },
+        "v1_raw_probs": [
+          0.9776281714439392,
+          0.015931587666273117,
+          0.0009364670258946717,
+          0.005503788590431213
+        ],
+        "v1_latency_ms": 18.59,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9979,
+        "v2_probabilities": {
+          "glioma": 0.9978744983673096,
+          "meningioma": 0.0013783805770799518,
+          "notumor": 6.676055636489764e-05,
+          "pituitary": 0.0006803772994317114
+        },
+        "v2_raw_probs": [
+          0.9978744983673096,
+          0.0013783805770799518,
+          6.676055636489764e-05,
+          0.0006803772994317114
+        ],
+        "v2_latency_ms": 29.94,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 23370,
+          "lesion_area_percentage": 46.58
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0168,
+          "margin": 0.9965,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 24.08,
+          "std_intensity": 30.01
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P011_meningioma_T1CE.jpg",
+        "ground_truth": "meningioma",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.7451,
+        "v1_probabilities": {
+          "glioma": 0.013085823506116867,
+          "meningioma": 0.23196861147880554,
+          "notumor": 0.745089590549469,
+          "pituitary": 0.009855998679995537
+        },
+        "v1_raw_probs": [
+          0.013085823506116867,
+          0.23196861147880554,
+          0.745089590549469,
+          0.009855998679995537
+        ],
+        "v1_latency_ms": 18.59,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.8476,
+        "v2_probabilities": {
+          "glioma": 0.10927686095237732,
+          "meningioma": 0.8475638628005981,
+          "notumor": 0.042559534311294556,
+          "pituitary": 0.0005997444968670607
+        },
+        "v2_raw_probs": [
+          0.10927686095237732,
+          0.8475638628005981,
+          0.042559534311294556,
+          0.0005997444968670607
+        ],
+        "v2_latency_ms": 29.94,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 13891,
+          "lesion_area_percentage": 27.68
+        },
+        "v2_uncertainty": {
+          "entropy": 0.5209,
+          "margin": 0.7383,
+          "reliability_label": "UNCERTAIN_BORDERLINE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 63.22,
+          "std_intensity": 42.65
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P012_meningioma_T1CE.jpg",
+        "ground_truth": "meningioma",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "meningioma",
+        "v1_confidence": 0.3801,
+        "v1_probabilities": {
+          "glioma": 0.2843204438686371,
+          "meningioma": 0.38010916113853455,
+          "notumor": 0.1834244579076767,
+          "pituitary": 0.1521458774805069
+        },
+        "v1_raw_probs": [
+          0.2843204438686371,
+          0.38010916113853455,
+          0.1834244579076767,
+          0.1521458774805069
+        ],
+        "v1_latency_ms": 18.59,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.9854,
+        "v2_probabilities": {
+          "glioma": 0.0005674967542290688,
+          "meningioma": 0.9853798747062683,
+          "notumor": 0.01247402187436819,
+          "pituitary": 0.0015785559080541134
+        },
+        "v2_raw_probs": [
+          0.0005674967542290688,
+          0.9853798747062683,
+          0.01247402187436819,
+          0.0015785559080541134
+        ],
+        "v2_latency_ms": 29.94,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 17459,
+          "lesion_area_percentage": 34.8
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0836,
+          "margin": 0.9729,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 86.45,
+          "std_intensity": 66.61
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P013_meningioma_T1CE.jpg",
+        "ground_truth": "meningioma",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.8274,
+        "v1_probabilities": {
+          "glioma": 0.11803992092609406,
+          "meningioma": 0.052388329058885574,
+          "notumor": 0.82737797498703,
+          "pituitary": 0.0021937887649983168
+        },
+        "v1_raw_probs": [
+          0.11803992092609406,
+          0.052388329058885574,
+          0.82737797498703,
+          0.0021937887649983168
+        ],
+        "v1_latency_ms": 18.67,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.8124,
+        "v2_probabilities": {
+          "glioma": 0.02913687750697136,
+          "meningioma": 0.8123778700828552,
+          "notumor": 0.15702557563781738,
+          "pituitary": 0.0014596752589568496
+        },
+        "v2_raw_probs": [
+          0.02913687750697136,
+          0.8123778700828552,
+          0.15702557563781738,
+          0.0014596752589568496
+        ],
+        "v2_latency_ms": 34.94,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 6900,
+          "lesion_area_percentage": 13.75
+        },
+        "v2_uncertainty": {
+          "entropy": 0.5721,
+          "margin": 0.6554,
+          "reliability_label": "UNCERTAIN_BORDERLINE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 33.07,
+          "std_intensity": 38.65
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P014_meningioma_T1CE.jpg",
+        "ground_truth": "meningioma",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "meningioma",
+        "v1_confidence": 0.7384,
+        "v1_probabilities": {
+          "glioma": 0.17705833911895752,
+          "meningioma": 0.7383607029914856,
+          "notumor": 0.001461238949559629,
+          "pituitary": 0.083119697868824
+        },
+        "v1_raw_probs": [
+          0.17705833911895752,
+          0.7383607029914856,
+          0.001461238949559629,
+          0.083119697868824
+        ],
+        "v1_latency_ms": 18.67,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.9567,
+        "v2_probabilities": {
+          "glioma": 0.0019063857616856694,
+          "meningioma": 0.95672208070755,
+          "notumor": 0.022699372842907906,
+          "pituitary": 0.01867225579917431
+        },
+        "v2_raw_probs": [
+          0.0019063857616856694,
+          0.95672208070755,
+          0.022699372842907906,
+          0.01867225579917431
+        ],
+        "v2_latency_ms": 34.94,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 25144,
+          "lesion_area_percentage": 50.11
+        },
+        "v2_uncertainty": {
+          "entropy": 0.2145,
+          "margin": 0.934,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": true,
+          "mean_intensity": 90.39,
+          "std_intensity": 69.55
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P015_meningioma_T1CE.jpg",
+        "ground_truth": "meningioma",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "meningioma",
+        "v1_confidence": 0.5747,
+        "v1_probabilities": {
+          "glioma": 0.3297871947288513,
+          "meningioma": 0.5746549367904663,
+          "notumor": 0.0031110523268580437,
+          "pituitary": 0.09244685620069504
+        },
+        "v1_raw_probs": [
+          0.3297871947288513,
+          0.5746549367904663,
+          0.0031110523268580437,
+          0.09244685620069504
+        ],
+        "v1_latency_ms": 18.67,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.9682,
+        "v2_probabilities": {
+          "glioma": 0.002927621128037572,
+          "meningioma": 0.9682415723800659,
+          "notumor": 0.0035246608313173056,
+          "pituitary": 0.025306113064289093
+        },
+        "v2_raw_probs": [
+          0.002927621128037572,
+          0.9682415723800659,
+          0.0035246608313173056,
+          0.025306113064289093
+        ],
+        "v2_latency_ms": 34.94,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 25389,
+          "lesion_area_percentage": 50.6
+        },
+        "v2_uncertainty": {
+          "entropy": 0.1613,
+          "margin": 0.9429,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 76.08,
+          "std_intensity": 45.71
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P016_meningioma_T1CE.jpg",
+        "ground_truth": "meningioma",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "meningioma",
+        "v1_confidence": 0.6914,
+        "v1_probabilities": {
+          "glioma": 0.00020157323160674423,
+          "meningioma": 0.6914479732513428,
+          "notumor": 0.29927465319633484,
+          "pituitary": 0.009075832553207874
+        },
+        "v1_raw_probs": [
+          0.00020157323160674423,
+          0.6914479732513428,
+          0.29927465319633484,
+          0.009075832553207874
+        ],
+        "v1_latency_ms": 18.67,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.9584,
+        "v2_probabilities": {
+          "glioma": 0.0006842517177574337,
+          "meningioma": 0.9584256410598755,
+          "notumor": 0.03386831656098366,
+          "pituitary": 0.0070218052715063095
+        },
+        "v2_raw_probs": [
+          0.0006842517177574337,
+          0.9584256410598755,
+          0.03386831656098366,
+          0.0070218052715063095
+        ],
+        "v2_latency_ms": 34.94,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 14804,
+          "lesion_area_percentage": 29.5
+        },
+        "v2_uncertainty": {
+          "entropy": 0.1952,
+          "margin": 0.9246,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 58.33,
+          "std_intensity": 50.14
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P017_meningioma_T1CE.jpg",
+        "ground_truth": "meningioma",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.989,
+        "v1_probabilities": {
+          "glioma": 0.0004875173035543412,
+          "meningioma": 0.010382184758782387,
+          "notumor": 0.988953709602356,
+          "pituitary": 0.0001766211207723245
+        },
+        "v1_raw_probs": [
+          0.0004875173035543412,
+          0.010382184758782387,
+          0.988953709602356,
+          0.0001766211207723245
+        ],
+        "v1_latency_ms": 18.39,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.942,
+        "v2_probabilities": {
+          "glioma": 0.00036788336001336575,
+          "meningioma": 0.05759914219379425,
+          "notumor": 0.9419651031494141,
+          "pituitary": 6.784764264011756e-05
+        },
+        "v2_raw_probs": [
+          0.00036788336001336575,
+          0.05759914219379425,
+          0.9419651031494141,
+          6.784764264011756e-05
+        ],
+        "v2_latency_ms": 22.66,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 3979,
+          "lesion_area_percentage": 7.93
+        },
+        "v2_uncertainty": {
+          "entropy": 0.2243,
+          "margin": 0.8844,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 87.68,
+          "std_intensity": 76.3
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P018_meningioma_T1CE.jpg",
+        "ground_truth": "meningioma",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.4651,
+        "v1_probabilities": {
+          "glioma": 0.4651440680027008,
+          "meningioma": 0.28543439507484436,
+          "notumor": 0.21916572749614716,
+          "pituitary": 0.030255883932113647
+        },
+        "v1_raw_probs": [
+          0.4651440680027008,
+          0.28543439507484436,
+          0.21916572749614716,
+          0.030255883932113647
+        ],
+        "v1_latency_ms": 18.39,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.9716,
+        "v2_probabilities": {
+          "glioma": 0.02539885602891445,
+          "meningioma": 0.971581757068634,
+          "notumor": 0.0002720054762903601,
+          "pituitary": 0.0027473201043903828
+        },
+        "v2_raw_probs": [
+          0.02539885602891445,
+          0.971581757068634,
+          0.0002720054762903601,
+          0.0027473201043903828
+        ],
+        "v2_latency_ms": 22.66,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 17939,
+          "lesion_area_percentage": 35.75
+        },
+        "v2_uncertainty": {
+          "entropy": 0.1397,
+          "margin": 0.9462,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 32.86,
+          "std_intensity": 43.4
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P019_meningioma_T1CE.jpg",
+        "ground_truth": "meningioma",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.5031,
+        "v1_probabilities": {
+          "glioma": 0.08599923551082611,
+          "meningioma": 0.3837270438671112,
+          "notumor": 0.5031210780143738,
+          "pituitary": 0.02715267241001129
+        },
+        "v1_raw_probs": [
+          0.08599923551082611,
+          0.3837270438671112,
+          0.5031210780143738,
+          0.02715267241001129
+        ],
+        "v1_latency_ms": 18.39,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.9966,
+        "v2_probabilities": {
+          "glioma": 0.0027647989336401224,
+          "meningioma": 0.996599018573761,
+          "notumor": 0.00030352038447745144,
+          "pituitary": 0.0003326260484755039
+        },
+        "v2_raw_probs": [
+          0.0027647989336401224,
+          0.996599018573761,
+          0.00030352038447745144,
+          0.0003326260484755039
+        ],
+        "v2_latency_ms": 22.66,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 12268,
+          "lesion_area_percentage": 24.45
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0248,
+          "margin": 0.9938,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 31.1,
+          "std_intensity": 51.05
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P020_meningioma_T1CE.jpg",
+        "ground_truth": "meningioma",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.9869,
+        "v1_probabilities": {
+          "glioma": 0.00627461913973093,
+          "meningioma": 0.006831099279224873,
+          "notumor": 4.0411272493656725e-05,
+          "pituitary": 0.986853837966919
+        },
+        "v1_raw_probs": [
+          0.00627461913973093,
+          0.006831099279224873,
+          4.0411272493656725e-05,
+          0.986853837966919
+        ],
+        "v1_latency_ms": 18.39,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.6499,
+        "v2_probabilities": {
+          "glioma": 0.005061412695795298,
+          "meningioma": 0.6499314308166504,
+          "notumor": 0.00017217174172401428,
+          "pituitary": 0.34483495354652405
+        },
+        "v2_raw_probs": [
+          0.005061412695795298,
+          0.6499314308166504,
+          0.00017217174172401428,
+          0.34483495354652405
+        ],
+        "v2_latency_ms": 22.66,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 25074,
+          "lesion_area_percentage": 49.97
+        },
+        "v2_uncertainty": {
+          "entropy": 0.6754,
+          "margin": 0.3051,
+          "reliability_label": "UNCERTAIN_BORDERLINE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 42.36,
+          "std_intensity": 47.9
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P021_notumor_T1CE.jpg",
+        "ground_truth": "notumor",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.8473,
+        "v1_probabilities": {
+          "glioma": 0.0007294563110917807,
+          "meningioma": 0.14962388575077057,
+          "notumor": 0.8473115563392639,
+          "pituitary": 0.0023351027630269527
+        },
+        "v1_raw_probs": [
+          0.0007294563110917807,
+          0.14962388575077057,
+          0.8473115563392639,
+          0.0023351027630269527
+        ],
+        "v1_latency_ms": 16.74,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9982,
+        "v2_probabilities": {
+          "glioma": 0.00010857373126782477,
+          "meningioma": 0.0016382342437282205,
+          "notumor": 0.9982221722602844,
+          "pituitary": 3.1048653909238055e-05
+        },
+        "v2_raw_probs": [
+          0.00010857373126782477,
+          0.0016382342437282205,
+          0.9982221722602844,
+          3.1048653909238055e-05
+        ],
+        "v2_latency_ms": 38.75,
+        "v2_segmentation": {
+          "lesion_detected": false,
+          "lesion_mask_pixels": 0,
+          "lesion_area_percentage": 0.0
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0136,
+          "margin": 0.9966,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 44.97,
+          "std_intensity": 50.54
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P022_notumor_T1CE.jpg",
+        "ground_truth": "notumor",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.9039,
+        "v1_probabilities": {
+          "glioma": 0.02542186714708805,
+          "meningioma": 0.06386169791221619,
+          "notumor": 0.9038735032081604,
+          "pituitary": 0.006842845119535923
+        },
+        "v1_raw_probs": [
+          0.02542186714708805,
+          0.06386169791221619,
+          0.9038735032081604,
+          0.006842845119535923
+        ],
+        "v1_latency_ms": 16.74,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9728,
+        "v2_probabilities": {
+          "glioma": 0.010116159915924072,
+          "meningioma": 0.016883155331015587,
+          "notumor": 0.9727762937545776,
+          "pituitary": 0.00022435355640482157
+        },
+        "v2_raw_probs": [
+          0.010116159915924072,
+          0.016883155331015587,
+          0.9727762937545776,
+          0.00022435355640482157
+        ],
+        "v2_latency_ms": 38.75,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 87,
+          "lesion_area_percentage": 0.17
+        },
+        "v2_uncertainty": {
+          "entropy": 0.1441,
+          "margin": 0.9559,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 32.5,
+          "std_intensity": 37.74
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P023_notumor_T1CE.jpg",
+        "ground_truth": "notumor",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.9008,
+        "v1_probabilities": {
+          "glioma": 0.0782386064529419,
+          "meningioma": 0.007377758622169495,
+          "notumor": 0.9007631540298462,
+          "pituitary": 0.013620521873235703
+        },
+        "v1_raw_probs": [
+          0.0782386064529419,
+          0.007377758622169495,
+          0.9007631540298462,
+          0.013620521873235703
+        ],
+        "v1_latency_ms": 16.74,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9995,
+        "v2_probabilities": {
+          "glioma": 8.617757703177631e-05,
+          "meningioma": 0.0003435699618421495,
+          "notumor": 0.9995496869087219,
+          "pituitary": 2.0541989215416834e-05
+        },
+        "v2_raw_probs": [
+          8.617757703177631e-05,
+          0.0003435699618421495,
+          0.9995496869087219,
+          2.0541989215416834e-05
+        ],
+        "v2_latency_ms": 38.75,
+        "v2_segmentation": {
+          "lesion_detected": false,
+          "lesion_mask_pixels": 2,
+          "lesion_area_percentage": 0.0
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0042,
+          "margin": 0.9992,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 32.32,
+          "std_intensity": 38.16
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P024_notumor_T1CE.jpg",
+        "ground_truth": "notumor",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.852,
+        "v1_probabilities": {
+          "glioma": 0.010595053434371948,
+          "meningioma": 0.13019537925720215,
+          "notumor": 0.851988673210144,
+          "pituitary": 0.007220910396426916
+        },
+        "v1_raw_probs": [
+          0.010595053434371948,
+          0.13019537925720215,
+          0.851988673210144,
+          0.007220910396426916
+        ],
+        "v1_latency_ms": 16.74,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9563,
+        "v2_probabilities": {
+          "glioma": 0.03416389599442482,
+          "meningioma": 0.008656037971377373,
+          "notumor": 0.9562637805938721,
+          "pituitary": 0.0009163232170976698
+        },
+        "v2_raw_probs": [
+          0.03416389599442482,
+          0.008656037971377373,
+          0.9562637805938721,
+          0.0009163232170976698
+        ],
+        "v2_latency_ms": 38.75,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 9986,
+          "lesion_area_percentage": 19.9
+        },
+        "v2_uncertainty": {
+          "entropy": 0.2056,
+          "margin": 0.9221,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 55.81,
+          "std_intensity": 43.24
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P025_notumor_T1CE.jpg",
+        "ground_truth": "notumor",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.4923,
+        "v1_probabilities": {
+          "glioma": 0.08356960117816925,
+          "meningioma": 0.2870085537433624,
+          "notumor": 0.49233096837997437,
+          "pituitary": 0.13709086179733276
+        },
+        "v1_raw_probs": [
+          0.08356960117816925,
+          0.2870085537433624,
+          0.49233096837997437,
+          0.13709086179733276
+        ],
+        "v1_latency_ms": 16.77,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.995,
+        "v2_probabilities": {
+          "glioma": 0.00016575038898736238,
+          "meningioma": 0.0046911826357245445,
+          "notumor": 0.995048463344574,
+          "pituitary": 9.453094389755279e-05
+        },
+        "v2_raw_probs": [
+          0.00016575038898736238,
+          0.0046911826357245445,
+          0.995048463344574,
+          9.453094389755279e-05
+        ],
+        "v2_latency_ms": 34.31,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 4685,
+          "lesion_area_percentage": 9.34
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0324,
+          "margin": 0.9904,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 28.55,
+          "std_intensity": 36.95
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P026_notumor_T1CE.jpg",
+        "ground_truth": "notumor",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.9662,
+        "v1_probabilities": {
+          "glioma": 0.001628194935619831,
+          "meningioma": 0.03190350905060768,
+          "notumor": 0.9662467241287231,
+          "pituitary": 0.00022161183005664498
+        },
+        "v1_raw_probs": [
+          0.001628194935619831,
+          0.03190350905060768,
+          0.9662467241287231,
+          0.00022161183005664498
+        ],
+        "v1_latency_ms": 16.77,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9995,
+        "v2_probabilities": {
+          "glioma": 4.53977299912367e-05,
+          "meningioma": 0.0004799000162165612,
+          "notumor": 0.99946528673172,
+          "pituitary": 9.371424312121235e-06
+        },
+        "v2_raw_probs": [
+          4.53977299912367e-05,
+          0.0004799000162165612,
+          0.99946528673172,
+          9.371424312121235e-06
+        ],
+        "v2_latency_ms": 34.31,
+        "v2_segmentation": {
+          "lesion_detected": false,
+          "lesion_mask_pixels": 6,
+          "lesion_area_percentage": 0.01
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0048,
+          "margin": 0.999,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 51.69,
+          "std_intensity": 31.28
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P027_notumor_T1CE.jpg",
+        "ground_truth": "notumor",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.9159,
+        "v1_probabilities": {
+          "glioma": 0.04744451120495796,
+          "meningioma": 0.029236406087875366,
+          "notumor": 0.915867269039154,
+          "pituitary": 0.007451715879142284
+        },
+        "v1_raw_probs": [
+          0.04744451120495796,
+          0.029236406087875366,
+          0.915867269039154,
+          0.007451715879142284
+        ],
+        "v1_latency_ms": 16.77,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9996,
+        "v2_probabilities": {
+          "glioma": 0.00010767331696115434,
+          "meningioma": 0.00027653048164211214,
+          "notumor": 0.9996063113212585,
+          "pituitary": 9.540196515445132e-06
+        },
+        "v2_raw_probs": [
+          0.00010767331696115434,
+          0.00027653048164211214,
+          0.9996063113212585,
+          9.540196515445132e-06
+        ],
+        "v2_latency_ms": 34.31,
+        "v2_segmentation": {
+          "lesion_detected": false,
+          "lesion_mask_pixels": 0,
+          "lesion_area_percentage": 0.0
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0038,
+          "margin": 0.9993,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": true,
+          "mean_intensity": 54.19,
+          "std_intensity": 82.24
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P028_notumor_T1CE.jpg",
+        "ground_truth": "notumor",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.7501,
+        "v1_probabilities": {
+          "glioma": 0.08705686777830124,
+          "meningioma": 0.15779231488704681,
+          "notumor": 0.7501025795936584,
+          "pituitary": 0.005048290826380253
+        },
+        "v1_raw_probs": [
+          0.08705686777830124,
+          0.15779231488704681,
+          0.7501025795936584,
+          0.005048290826380253
+        ],
+        "v1_latency_ms": 16.77,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9985,
+        "v2_probabilities": {
+          "glioma": 4.89587000629399e-05,
+          "meningioma": 0.001376928761601448,
+          "notumor": 0.9985252022743225,
+          "pituitary": 4.8898134991759434e-05
+        },
+        "v2_raw_probs": [
+          4.89587000629399e-05,
+          0.001376928761601448,
+          0.9985252022743225,
+          4.8898134991759434e-05
+        ],
+        "v2_latency_ms": 34.31,
+        "v2_segmentation": {
+          "lesion_detected": false,
+          "lesion_mask_pixels": 1,
+          "lesion_area_percentage": 0.0
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0115,
+          "margin": 0.9971,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 50.56,
+          "std_intensity": 59.75
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P029_notumor_T1CE.jpg",
+        "ground_truth": "notumor",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.996,
+        "v1_probabilities": {
+          "glioma": 0.001964169554412365,
+          "meningioma": 0.0015759030357003212,
+          "notumor": 0.9959677457809448,
+          "pituitary": 0.0004921537474729121
+        },
+        "v1_raw_probs": [
+          0.001964169554412365,
+          0.0015759030357003212,
+          0.9959677457809448,
+          0.0004921537474729121
+        ],
+        "v1_latency_ms": 16.82,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9997,
+        "v2_probabilities": {
+          "glioma": 0.00012122371117584407,
+          "meningioma": 0.0001466321846237406,
+          "notumor": 0.9997225403785706,
+          "pituitary": 9.49073819356272e-06
+        },
+        "v2_raw_probs": [
+          0.00012122371117584407,
+          0.0001466321846237406,
+          0.9997225403785706,
+          9.49073819356272e-06
+        ],
+        "v2_latency_ms": 26.84,
+        "v2_segmentation": {
+          "lesion_detected": false,
+          "lesion_mask_pixels": 0,
+          "lesion_area_percentage": 0.0
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0028,
+          "margin": 0.9996,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 32.54,
+          "std_intensity": 52.3
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P030_notumor_T1CE.jpg",
+        "ground_truth": "notumor",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.9837,
+        "v1_probabilities": {
+          "glioma": 0.0004119682125747204,
+          "meningioma": 0.007096848450601101,
+          "notumor": 0.9836788773536682,
+          "pituitary": 0.008812272921204567
+        },
+        "v1_raw_probs": [
+          0.0004119682125747204,
+          0.007096848450601101,
+          0.9836788773536682,
+          0.008812272921204567
+        ],
+        "v1_latency_ms": 16.82,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9994,
+        "v2_probabilities": {
+          "glioma": 1.4623966308136005e-05,
+          "meningioma": 0.0005931665655225515,
+          "notumor": 0.9993744492530823,
+          "pituitary": 1.7756412489688955e-05
+        },
+        "v2_raw_probs": [
+          1.4623966308136005e-05,
+          0.0005931665655225515,
+          0.9993744492530823,
+          1.7756412489688955e-05
+        ],
+        "v2_latency_ms": 26.84,
+        "v2_segmentation": {
+          "lesion_detected": false,
+          "lesion_mask_pixels": 24,
+          "lesion_area_percentage": 0.05
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0054,
+          "margin": 0.9988,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 58.53,
+          "std_intensity": 61.84
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P031_pituitary_T1CE.jpg",
+        "ground_truth": "pituitary",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.9768,
+        "v1_probabilities": {
+          "glioma": 0.015839308500289917,
+          "meningioma": 0.004823907278478146,
+          "notumor": 0.002490323968231678,
+          "pituitary": 0.9768463969230652
+        },
+        "v1_raw_probs": [
+          0.015839308500289917,
+          0.004823907278478146,
+          0.002490323968231678,
+          0.9768463969230652
+        ],
+        "v1_latency_ms": 16.82,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9995,
+        "v2_probabilities": {
+          "glioma": 8.406864253629465e-06,
+          "meningioma": 0.00011008262663381174,
+          "notumor": 0.0004017801838926971,
+          "pituitary": 0.9994798302650452
+        },
+        "v2_raw_probs": [
+          8.406864253629465e-06,
+          0.00011008262663381174,
+          0.0004017801838926971,
+          0.9994798302650452
+        ],
+        "v2_latency_ms": 26.84,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 34530,
+          "lesion_area_percentage": 68.82
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0048,
+          "margin": 0.9991,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 55.14,
+          "std_intensity": 38.23
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P032_pituitary_T1CE.jpg",
+        "ground_truth": "pituitary",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.9872,
+        "v1_probabilities": {
+          "glioma": 0.00013394917186815292,
+          "meningioma": 0.01121037919074297,
+          "notumor": 0.0014773454749956727,
+          "pituitary": 0.9871783256530762
+        },
+        "v1_raw_probs": [
+          0.00013394917186815292,
+          0.01121037919074297,
+          0.0014773454749956727,
+          0.9871783256530762
+        ],
+        "v1_latency_ms": 16.82,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9994,
+        "v2_probabilities": {
+          "glioma": 3.8389378460124135e-05,
+          "meningioma": 0.0005230638198554516,
+          "notumor": 7.764265319565311e-05,
+          "pituitary": 0.9993608593940735
+        },
+        "v2_raw_probs": [
+          3.8389378460124135e-05,
+          0.0005230638198554516,
+          7.764265319565311e-05,
+          0.9993608593940735
+        ],
+        "v2_latency_ms": 26.84,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 24840,
+          "lesion_area_percentage": 49.51
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0057,
+          "margin": 0.9988,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 44.6,
+          "std_intensity": 46.59
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P033_pituitary_T1CE.jpg",
+        "ground_truth": "pituitary",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.8429,
+        "v1_probabilities": {
+          "glioma": 0.0002582719607744366,
+          "meningioma": 0.051349278539419174,
+          "notumor": 0.10544653981924057,
+          "pituitary": 0.8429458737373352
+        },
+        "v1_raw_probs": [
+          0.0002582719607744366,
+          0.051349278539419174,
+          0.10544653981924057,
+          0.8429458737373352
+        ],
+        "v1_latency_ms": 20.26,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9949,
+        "v2_probabilities": {
+          "glioma": 3.83143596991431e-05,
+          "meningioma": 0.0040428610518574715,
+          "notumor": 0.0010102713713422418,
+          "pituitary": 0.9949085116386414
+        },
+        "v2_raw_probs": [
+          3.83143596991431e-05,
+          0.0040428610518574715,
+          0.0010102713713422418,
+          0.9949085116386414
+        ],
+        "v2_latency_ms": 21.18,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 25805,
+          "lesion_area_percentage": 51.43
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0347,
+          "margin": 0.9909,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 45.28,
+          "std_intensity": 40.13
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P034_pituitary_T1CE.jpg",
+        "ground_truth": "pituitary",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.979,
+        "v1_probabilities": {
+          "glioma": 1.7392931113136e-05,
+          "meningioma": 0.013205473311245441,
+          "notumor": 0.0077548944391310215,
+          "pituitary": 0.979022204875946
+        },
+        "v1_raw_probs": [
+          1.7392931113136e-05,
+          0.013205473311245441,
+          0.0077548944391310215,
+          0.979022204875946
+        ],
+        "v1_latency_ms": 20.26,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.4181,
+        "v2_probabilities": {
+          "glioma": 0.00027903917361982167,
+          "meningioma": 0.4180810749530792,
+          "notumor": 0.16792725026607513,
+          "pituitary": 0.41371262073516846
+        },
+        "v2_raw_probs": [
+          0.00027903917361982167,
+          0.4180810749530792,
+          0.16792725026607513,
+          0.41371262073516846
+        ],
+        "v2_latency_ms": 21.18,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 27828,
+          "lesion_area_percentage": 55.46
+        },
+        "v2_uncertainty": {
+          "entropy": 1.0316,
+          "margin": 0.0044,
+          "reliability_label": "UNCERTAIN_BORDERLINE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 51.67,
+          "std_intensity": 44.97
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P035_pituitary_T1CE.jpg",
+        "ground_truth": "pituitary",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.9852,
+        "v1_probabilities": {
+          "glioma": 0.00011963865836150944,
+          "meningioma": 0.01417356263846159,
+          "notumor": 0.00046664223191328347,
+          "pituitary": 0.9852402210235596
+        },
+        "v1_raw_probs": [
+          0.00011963865836150944,
+          0.01417356263846159,
+          0.00046664223191328347,
+          0.9852402210235596
+        ],
+        "v1_latency_ms": 20.26,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9945,
+        "v2_probabilities": {
+          "glioma": 2.0979416149202734e-05,
+          "meningioma": 0.003621438518166542,
+          "notumor": 0.0018414471996948123,
+          "pituitary": 0.9945161938667297
+        },
+        "v2_raw_probs": [
+          2.0979416149202734e-05,
+          0.003621438518166542,
+          0.0018414471996948123,
+          0.9945161938667297
+        ],
+        "v2_latency_ms": 21.18,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 32046,
+          "lesion_area_percentage": 63.87
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0376,
+          "margin": 0.9909,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 49.1,
+          "std_intensity": 39.83
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P036_pituitary_T1CE.jpg",
+        "ground_truth": "pituitary",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.9625,
+        "v1_probabilities": {
+          "glioma": 0.004756658338010311,
+          "meningioma": 0.01078508049249649,
+          "notumor": 0.022004248574376106,
+          "pituitary": 0.9624539613723755
+        },
+        "v1_raw_probs": [
+          0.004756658338010311,
+          0.01078508049249649,
+          0.022004248574376106,
+          0.9624539613723755
+        ],
+        "v1_latency_ms": 20.26,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9987,
+        "v2_probabilities": {
+          "glioma": 4.577754225465469e-05,
+          "meningioma": 0.0007107722922228277,
+          "notumor": 0.0005477778031490743,
+          "pituitary": 0.9986956715583801
+        },
+        "v2_raw_probs": [
+          4.577754225465469e-05,
+          0.0007107722922228277,
+          0.0005477778031490743,
+          0.9986956715583801
+        ],
+        "v2_latency_ms": 21.18,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 30093,
+          "lesion_area_percentage": 59.97
+        },
+        "v2_uncertainty": {
+          "entropy": 0.011,
+          "margin": 0.998,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 48.85,
+          "std_intensity": 39.45
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P037_pituitary_T1CE.jpg",
+        "ground_truth": "pituitary",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.7977,
+        "v1_probabilities": {
+          "glioma": 0.06570471823215485,
+          "meningioma": 0.10499471426010132,
+          "notumor": 0.03158832713961601,
+          "pituitary": 0.7977122664451599
+        },
+        "v1_raw_probs": [
+          0.06570471823215485,
+          0.10499471426010132,
+          0.03158832713961601,
+          0.7977122664451599
+        ],
+        "v1_latency_ms": 19.32,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9998,
+        "v2_probabilities": {
+          "glioma": 3.2795149309094995e-05,
+          "meningioma": 0.00012418886763043702,
+          "notumor": 7.416122389258817e-05,
+          "pituitary": 0.9997689127922058
+        },
+        "v2_raw_probs": [
+          3.2795149309094995e-05,
+          0.00012418886763043702,
+          7.416122389258817e-05,
+          0.9997689127922058
+        ],
+        "v2_latency_ms": 27.76,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 32476,
+          "lesion_area_percentage": 64.72
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0024,
+          "margin": 0.9996,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 53.79,
+          "std_intensity": 41.41
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P038_pituitary_T1CE.jpg",
+        "ground_truth": "pituitary",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.9358,
+        "v1_probabilities": {
+          "glioma": 0.011419828981161118,
+          "meningioma": 0.04994424805045128,
+          "notumor": 0.0028563241939991713,
+          "pituitary": 0.9357795715332031
+        },
+        "v1_raw_probs": [
+          0.011419828981161118,
+          0.04994424805045128,
+          0.0028563241939991713,
+          0.9357795715332031
+        ],
+        "v1_latency_ms": 19.32,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9605,
+        "v2_probabilities": {
+          "glioma": 0.00040647623245604336,
+          "meningioma": 0.03901573270559311,
+          "notumor": 7.624337013112381e-05,
+          "pituitary": 0.960501492023468
+        },
+        "v2_raw_probs": [
+          0.00040647623245604336,
+          0.03901573270559311,
+          7.624337013112381e-05,
+          0.960501492023468
+        ],
+        "v2_latency_ms": 27.76,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 24807,
+          "lesion_area_percentage": 49.44
+        },
+        "v2_uncertainty": {
+          "entropy": 0.1692,
+          "margin": 0.9215,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 42.53,
+          "std_intensity": 46.87
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P039_pituitary_T1CE.jpg",
+        "ground_truth": "pituitary",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.926,
+        "v1_probabilities": {
+          "glioma": 0.00043735693907365203,
+          "meningioma": 0.06995689123868942,
+          "notumor": 0.0036107078194618225,
+          "pituitary": 0.9259951114654541
+        },
+        "v1_raw_probs": [
+          0.00043735693907365203,
+          0.06995689123868942,
+          0.0036107078194618225,
+          0.9259951114654541
+        ],
+        "v1_latency_ms": 19.32,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9942,
+        "v2_probabilities": {
+          "glioma": 6.964838394196704e-05,
+          "meningioma": 0.005392028018832207,
+          "notumor": 0.0003075798449572176,
+          "pituitary": 0.9942307472229004
+        },
+        "v2_raw_probs": [
+          6.964838394196704e-05,
+          0.005392028018832207,
+          0.0003075798449572176,
+          0.9942307472229004
+        ],
+        "v2_latency_ms": 27.76,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 27613,
+          "lesion_area_percentage": 55.03
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0371,
+          "margin": 0.9888,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 43.28,
+          "std_intensity": 41.43
+        }
+      },
+      {
+        "filename": "TCIA-UCSF-P040_pituitary_T1CE.jpg",
+        "ground_truth": "pituitary",
+        "dataset_source": "dataset_a_tcia_ucsf",
+        "study_id": null,
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.7554,
+        "v1_probabilities": {
+          "glioma": 0.16788318753242493,
+          "meningioma": 0.06471505016088486,
+          "notumor": 0.011962510645389557,
+          "pituitary": 0.755439281463623
+        },
+        "v1_raw_probs": [
+          0.16788318753242493,
+          0.06471505016088486,
+          0.011962510645389557,
+          0.755439281463623
+        ],
+        "v1_latency_ms": 19.32,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9876,
+        "v2_probabilities": {
+          "glioma": 0.002470178296789527,
+          "meningioma": 0.009748850017786026,
+          "notumor": 0.00015893894305918366,
+          "pituitary": 0.987622082233429
+        },
+        "v2_raw_probs": [
+          0.002470178296789527,
+          0.009748850017786026,
+          0.00015893894305918366,
+          0.987622082233429
+        ],
+        "v2_latency_ms": 27.76,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 19953,
+          "lesion_area_percentage": 39.77
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0737,
+          "margin": 0.9779,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 34.54,
+          "std_intensity": 40.75
+        }
+      }
+    ]
+  },
+  "dataset_b_hms_oasis": {
+    "v1": {
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "macro_precision": 0.5204,
+      "macro_recall": 0.5,
+      "macro_f1": 0.4472,
+      "per_class_recall": {
+        "glioma": 0.5,
+        "meningioma": 0.1,
+        "notumor": 1.0,
+        "pituitary": 0.4
+      },
+      "per_class_precision": {
+        "glioma": 0.5556,
+        "meningioma": 0.5,
+        "notumor": 0.4545,
+        "pituitary": 0.5714
+      },
+      "per_class_f1": {
+        "glioma": 0.5263,
+        "meningioma": 0.1667,
+        "notumor": 0.625,
+        "pituitary": 0.4706
+      },
+      "per_class_support": {
+        "glioma": 10,
+        "meningioma": 10,
+        "notumor": 10,
+        "pituitary": 10
+      },
+      "tumor_sensitivity": 0.6,
+      "tumor_false_negatives": 12,
+      "actual_tumor_count": 30,
+      "confusion_matrix": [
+        [
+          5,
+          0,
+          4,
+          1
+        ],
+        [
+          3,
+          1,
+          4,
+          2
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          1,
+          1,
+          4,
+          4
+        ]
+      ],
+      "mean_confidence": 0.7849
+    },
+    "v2": {
+      "accuracy": 0.725,
+      "balanced_accuracy": 0.725,
+      "macro_precision": 0.7208,
+      "macro_recall": 0.725,
+      "macro_f1": 0.7168,
+      "per_class_recall": {
+        "glioma": 0.5,
+        "meningioma": 0.6,
+        "notumor": 1.0,
+        "pituitary": 0.8
+      },
+      "per_class_precision": {
+        "glioma": 0.625,
+        "meningioma": 0.6,
+        "notumor": 0.7692,
+        "pituitary": 0.8889
+      },
+      "per_class_f1": {
+        "glioma": 0.5556,
+        "meningioma": 0.6,
+        "notumor": 0.8696,
+        "pituitary": 0.8421
+      },
+      "per_class_support": {
+        "glioma": 10,
+        "meningioma": 10,
+        "notumor": 10,
+        "pituitary": 10
+      },
+      "tumor_sensitivity": 0.9,
+      "tumor_false_negatives": 3,
+      "actual_tumor_count": 30,
+      "confusion_matrix": [
+        [
+          5,
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          6,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          8
+        ]
+      ],
+      "mean_confidence": 0.8868,
+      "mean_entropy": 0.2685,
+      "uncertainty_flag_rate": 0.225,
+      "domain_shift_flag_rate": 0.125,
+      "mean_lesion_pixels_tumor": 20841.4,
+      "tumor_mask_detected_rate": 1.0
+    },
+    "records": [
+      {
+        "filename": "HMS-OASIS-P001_glioma_T2_weighted_FSE.jpg",
+        "ground_truth": "glioma",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.6193,
+        "v1_probabilities": {
+          "glioma": 0.6193128228187561,
+          "meningioma": 0.10049089789390564,
+          "notumor": 0.020262444391846657,
+          "pituitary": 0.25993385910987854
+        },
+        "v1_raw_probs": [
+          0.6193128228187561,
+          0.10049089789390564,
+          0.020262444391846657,
+          0.25993385910987854
+        ],
+        "v1_latency_ms": 18.6,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.429,
+        "v2_probabilities": {
+          "glioma": 0.02838207222521305,
+          "meningioma": 0.18843801319599152,
+          "notumor": 0.35414358973503113,
+          "pituitary": 0.42903631925582886
+        },
+        "v2_raw_probs": [
+          0.02838207222521305,
+          0.18843801319599152,
+          0.35414358973503113,
+          0.42903631925582886
+        ],
+        "v2_latency_ms": 38.24,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 11771,
+          "lesion_area_percentage": 23.46
+        },
+        "v2_uncertainty": {
+          "entropy": 1.1463,
+          "margin": 0.0749,
+          "reliability_label": "UNCERTAIN_BORDERLINE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 38.12,
+          "std_intensity": 54.81
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P002_glioma_T2_FLAIR.jpg",
+        "ground_truth": "glioma",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.4176,
+        "v1_probabilities": {
+          "glioma": 0.17739132046699524,
+          "meningioma": 0.20786848664283752,
+          "notumor": 0.19717858731746674,
+          "pituitary": 0.4175616502761841
+        },
+        "v1_raw_probs": [
+          0.17739132046699524,
+          0.20786848664283752,
+          0.19717858731746674,
+          0.4175616502761841
+        ],
+        "v1_latency_ms": 18.6,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.8937,
+        "v2_probabilities": {
+          "glioma": 0.04952158033847809,
+          "meningioma": 0.8937212824821472,
+          "notumor": 0.033818319439888,
+          "pituitary": 0.022938840091228485
+        },
+        "v2_raw_probs": [
+          0.04952158033847809,
+          0.8937212824821472,
+          0.033818319439888,
+          0.022938840091228485
+        ],
+        "v2_latency_ms": 38.24,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 26058,
+          "lesion_area_percentage": 51.93
+        },
+        "v2_uncertainty": {
+          "entropy": 0.4504,
+          "margin": 0.8442,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 53.36,
+          "std_intensity": 49.23
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P003_glioma_Non_contrast_T1.jpg",
+        "ground_truth": "glioma",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.832,
+        "v1_probabilities": {
+          "glioma": 0.018350884318351746,
+          "meningioma": 0.14452368021011353,
+          "notumor": 0.8320102095603943,
+          "pituitary": 0.0051151905208826065
+        },
+        "v1_raw_probs": [
+          0.018350884318351746,
+          0.14452368021011353,
+          0.8320102095603943,
+          0.0051151905208826065
+        ],
+        "v1_latency_ms": 18.6,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.765,
+        "v2_probabilities": {
+          "glioma": 0.23087286949157715,
+          "meningioma": 0.7650368213653564,
+          "notumor": 0.0006769087631255388,
+          "pituitary": 0.003413386642932892
+        },
+        "v2_raw_probs": [
+          0.23087286949157715,
+          0.7650368213653564,
+          0.0006769087631255388,
+          0.003413386642932892
+        ],
+        "v2_latency_ms": 38.24,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 21742,
+          "lesion_area_percentage": 43.33
+        },
+        "v2_uncertainty": {
+          "entropy": 0.5677,
+          "margin": 0.5342,
+          "reliability_label": "UNCERTAIN_BORDERLINE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 51.51,
+          "std_intensity": 34.14
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P004_glioma_Proton_Density_(PD).jpg",
+        "ground_truth": "glioma",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.7528,
+        "v1_probabilities": {
+          "glioma": 0.009108015336096287,
+          "meningioma": 0.23241876065731049,
+          "notumor": 0.7527910470962524,
+          "pituitary": 0.005682123359292746
+        },
+        "v1_raw_probs": [
+          0.009108015336096287,
+          0.23241876065731049,
+          0.7527910470962524,
+          0.005682123359292746
+        ],
+        "v1_latency_ms": 18.6,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.5412,
+        "v2_probabilities": {
+          "glioma": 0.4552544355392456,
+          "meningioma": 0.5412230491638184,
+          "notumor": 0.0017623205203562975,
+          "pituitary": 0.0017601479776203632
+        },
+        "v2_raw_probs": [
+          0.4552544355392456,
+          0.5412230491638184,
+          0.0017623205203562975,
+          0.0017601479776203632
+        ],
+        "v2_latency_ms": 38.24,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 24233,
+          "lesion_area_percentage": 48.3
+        },
+        "v2_uncertainty": {
+          "entropy": 0.7128,
+          "margin": 0.086,
+          "reliability_label": "UNCERTAIN_BORDERLINE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 64.64,
+          "std_intensity": 36.07
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P005_glioma_T2_weighted_FSE.jpg",
+        "ground_truth": "glioma",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.5363,
+        "v1_probabilities": {
+          "glioma": 0.5362724661827087,
+          "meningioma": 0.014237777329981327,
+          "notumor": 0.044604647904634476,
+          "pituitary": 0.40488508343696594
+        },
+        "v1_raw_probs": [
+          0.5362724661827087,
+          0.014237777329981327,
+          0.044604647904634476,
+          0.40488508343696594
+        ],
+        "v1_latency_ms": 19.49,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9841,
+        "v2_probabilities": {
+          "glioma": 0.011247842572629452,
+          "meningioma": 0.004216702189296484,
+          "notumor": 0.9840570092201233,
+          "pituitary": 0.00047834290307946503
+        },
+        "v2_raw_probs": [
+          0.011247842572629452,
+          0.004216702189296484,
+          0.9840570092201233,
+          0.00047834290307946503
+        ],
+        "v2_latency_ms": 35.13,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 5062,
+          "lesion_area_percentage": 10.09
+        },
+        "v2_uncertainty": {
+          "entropy": 0.093,
+          "margin": 0.9728,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 39.38,
+          "std_intensity": 51.54
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P006_glioma_T2_FLAIR.jpg",
+        "ground_truth": "glioma",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.9344,
+        "v1_probabilities": {
+          "glioma": 0.9343803524971008,
+          "meningioma": 0.017990682274103165,
+          "notumor": 0.04302161931991577,
+          "pituitary": 0.004607397131621838
+        },
+        "v1_raw_probs": [
+          0.9343803524971008,
+          0.017990682274103165,
+          0.04302161931991577,
+          0.004607397131621838
+        ],
+        "v1_latency_ms": 19.49,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9917,
+        "v2_probabilities": {
+          "glioma": 0.9916824102401733,
+          "meningioma": 0.0007010122062638402,
+          "notumor": 0.007475830148905516,
+          "pituitary": 0.00014070769248064607
+        },
+        "v2_raw_probs": [
+          0.9916824102401733,
+          0.0007010122062638402,
+          0.007475830148905516,
+          0.00014070769248064607
+        ],
+        "v2_latency_ms": 35.13,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 16243,
+          "lesion_area_percentage": 32.37
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0512,
+          "margin": 0.9842,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 34.82,
+          "std_intensity": 45.96
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P007_glioma_Non_contrast_T1.jpg",
+        "ground_truth": "glioma",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.7758,
+        "v1_probabilities": {
+          "glioma": 0.09219266474246979,
+          "meningioma": 0.05785816162824631,
+          "notumor": 0.7758433222770691,
+          "pituitary": 0.07410586625337601
+        },
+        "v1_raw_probs": [
+          0.09219266474246979,
+          0.05785816162824631,
+          0.7758433222770691,
+          0.07410586625337601
+        ],
+        "v1_latency_ms": 19.49,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9814,
+        "v2_probabilities": {
+          "glioma": 0.9813836216926575,
+          "meningioma": 0.010436352342367172,
+          "notumor": 0.0006608658586628735,
+          "pituitary": 0.007519245613366365
+        },
+        "v2_raw_probs": [
+          0.9813836216926575,
+          0.010436352342367172,
+          0.0006608658586628735,
+          0.007519245613366365
+        ],
+        "v2_latency_ms": 35.13,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 24366,
+          "lesion_area_percentage": 48.56
+        },
+        "v2_uncertainty": {
+          "entropy": 0.1077,
+          "margin": 0.9709,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": true,
+          "mean_intensity": 48.44,
+          "std_intensity": 24.93
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P008_glioma_Proton_Density_(PD).jpg",
+        "ground_truth": "glioma",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.8766,
+        "v1_probabilities": {
+          "glioma": 0.04415962100028992,
+          "meningioma": 0.07423106580972672,
+          "notumor": 0.8766483068466187,
+          "pituitary": 0.004961061757057905
+        },
+        "v1_raw_probs": [
+          0.04415962100028992,
+          0.07423106580972672,
+          0.8766483068466187,
+          0.004961061757057905
+        ],
+        "v1_latency_ms": 19.49,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9988,
+        "v2_probabilities": {
+          "glioma": 0.9988279938697815,
+          "meningioma": 0.0010280697606503963,
+          "notumor": 3.7826797779416665e-05,
+          "pituitary": 0.00010614312486723065
+        },
+        "v2_raw_probs": [
+          0.9988279938697815,
+          0.0010280697606503963,
+          3.7826797779416665e-05,
+          0.00010614312486723065
+        ],
+        "v2_latency_ms": 35.13,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 25510,
+          "lesion_area_percentage": 50.84
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0096,
+          "margin": 0.9978,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 64.09,
+          "std_intensity": 35.3
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P009_glioma_T2_weighted_FSE.jpg",
+        "ground_truth": "glioma",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.9308,
+        "v1_probabilities": {
+          "glioma": 0.9308294653892517,
+          "meningioma": 0.027430769056081772,
+          "notumor": 0.0007776758284308016,
+          "pituitary": 0.04096217826008797
+        },
+        "v1_raw_probs": [
+          0.9308294653892517,
+          0.027430769056081772,
+          0.0007776758284308016,
+          0.04096217826008797
+        ],
+        "v1_latency_ms": 18.98,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9796,
+        "v2_probabilities": {
+          "glioma": 0.9796488881111145,
+          "meningioma": 0.008431214839220047,
+          "notumor": 0.004861393943428993,
+          "pituitary": 0.00705856503918767
+        },
+        "v2_raw_probs": [
+          0.9796488881111145,
+          0.008431214839220047,
+          0.004861393943428993,
+          0.00705856503918767
+        ],
+        "v2_latency_ms": 21.43,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 18003,
+          "lesion_area_percentage": 35.88
+        },
+        "v2_uncertainty": {
+          "entropy": 0.1213,
+          "margin": 0.9712,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 45.69,
+          "std_intensity": 52.26
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P010_glioma_T2_FLAIR.jpg",
+        "ground_truth": "glioma",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.958,
+        "v1_probabilities": {
+          "glioma": 0.9580308198928833,
+          "meningioma": 0.012808301486074924,
+          "notumor": 0.0072974939830601215,
+          "pituitary": 0.02186330035328865
+        },
+        "v1_raw_probs": [
+          0.9580308198928833,
+          0.012808301486074924,
+          0.0072974939830601215,
+          0.02186330035328865
+        ],
+        "v1_latency_ms": 18.98,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9995,
+        "v2_probabilities": {
+          "glioma": 0.9995076656341553,
+          "meningioma": 0.00023117648379411548,
+          "notumor": 3.412208388908766e-05,
+          "pituitary": 0.00022707448806613684
+        },
+        "v2_raw_probs": [
+          0.9995076656341553,
+          0.00023117648379411548,
+          3.412208388908766e-05,
+          0.00022707448806613684
+        ],
+        "v2_latency_ms": 21.43,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 25114,
+          "lesion_area_percentage": 50.05
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0047,
+          "margin": 0.9993,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 36.17,
+          "std_intensity": 45.4
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P011_meningioma_T2_weighted_FSE.jpg",
+        "ground_truth": "meningioma",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.801,
+        "v1_probabilities": {
+          "glioma": 0.8010370135307312,
+          "meningioma": 0.06567507237195969,
+          "notumor": 0.03045063279569149,
+          "pituitary": 0.10283724218606949
+        },
+        "v1_raw_probs": [
+          0.8010370135307312,
+          0.06567507237195969,
+          0.03045063279569149,
+          0.10283724218606949
+        ],
+        "v1_latency_ms": 18.98,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.6718,
+        "v2_probabilities": {
+          "glioma": 0.6718039512634277,
+          "meningioma": 0.18520885705947876,
+          "notumor": 0.0707852691411972,
+          "pituitary": 0.07220186293125153
+        },
+        "v2_raw_probs": [
+          0.6718039512634277,
+          0.18520885705947876,
+          0.0707852691411972,
+          0.07220186293125153
+        ],
+        "v2_latency_ms": 21.43,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 10192,
+          "lesion_area_percentage": 20.31
+        },
+        "v2_uncertainty": {
+          "entropy": 0.9568,
+          "margin": 0.4866,
+          "reliability_label": "UNCERTAIN_BORDERLINE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 36.96,
+          "std_intensity": 54.38
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P012_meningioma_T2_FLAIR.jpg",
+        "ground_truth": "meningioma",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "meningioma",
+        "v1_confidence": 0.3223,
+        "v1_probabilities": {
+          "glioma": 0.2840780019760132,
+          "meningioma": 0.3222816288471222,
+          "notumor": 0.2627805769443512,
+          "pituitary": 0.13085973262786865
+        },
+        "v1_raw_probs": [
+          0.2840780019760132,
+          0.3222816288471222,
+          0.2627805769443512,
+          0.13085973262786865
+        ],
+        "v1_latency_ms": 18.98,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.9782,
+        "v2_probabilities": {
+          "glioma": 0.015097033232450485,
+          "meningioma": 0.9782481789588928,
+          "notumor": 0.001027147052809596,
+          "pituitary": 0.005627625621855259
+        },
+        "v2_raw_probs": [
+          0.015097033232450485,
+          0.9782481789588928,
+          0.001027147052809596,
+          0.005627625621855259
+        ],
+        "v2_latency_ms": 21.43,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 22987,
+          "lesion_area_percentage": 45.81
+        },
+        "v2_uncertainty": {
+          "entropy": 0.121,
+          "margin": 0.9632,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 36.25,
+          "std_intensity": 40.44
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P013_meningioma_Non_contrast_T1.jpg",
+        "ground_truth": "meningioma",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.7685,
+        "v1_probabilities": {
+          "glioma": 0.03412735089659691,
+          "meningioma": 0.18436266481876373,
+          "notumor": 0.7685474753379822,
+          "pituitary": 0.01296243816614151
+        },
+        "v1_raw_probs": [
+          0.03412735089659691,
+          0.18436266481876373,
+          0.7685474753379822,
+          0.01296243816614151
+        ],
+        "v1_latency_ms": 18.87,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.8802,
+        "v2_probabilities": {
+          "glioma": 0.11150885373353958,
+          "meningioma": 0.8802074790000916,
+          "notumor": 0.0008831014856696129,
+          "pituitary": 0.007400513160973787
+        },
+        "v2_raw_probs": [
+          0.11150885373353958,
+          0.8802074790000916,
+          0.0008831014856696129,
+          0.007400513160973787
+        ],
+        "v2_latency_ms": 19.21,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 28945,
+          "lesion_area_percentage": 57.69
+        },
+        "v2_uncertainty": {
+          "entropy": 0.3994,
+          "margin": 0.7687,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 49.93,
+          "std_intensity": 28.14
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P014_meningioma_Proton_Density_(PD).jpg",
+        "ground_truth": "meningioma",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.8673,
+        "v1_probabilities": {
+          "glioma": 0.004166445694863796,
+          "meningioma": 0.10943897068500519,
+          "notumor": 0.8673455715179443,
+          "pituitary": 0.01904902420938015
+        },
+        "v1_raw_probs": [
+          0.004166445694863796,
+          0.10943897068500519,
+          0.8673455715179443,
+          0.01904902420938015
+        ],
+        "v1_latency_ms": 18.87,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.9922,
+        "v2_probabilities": {
+          "glioma": 0.001900564064271748,
+          "meningioma": 0.9922477006912231,
+          "notumor": 0.0007605436258018017,
+          "pituitary": 0.005091152619570494
+        },
+        "v2_raw_probs": [
+          0.001900564064271748,
+          0.9922477006912231,
+          0.0007605436258018017,
+          0.005091152619570494
+        ],
+        "v2_latency_ms": 19.21,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 27589,
+          "lesion_area_percentage": 54.98
+        },
+        "v2_uncertainty": {
+          "entropy": 0.052,
+          "margin": 0.9872,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 69.56,
+          "std_intensity": 36.31
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P015_meningioma_T2_weighted_FSE.jpg",
+        "ground_truth": "meningioma",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.824,
+        "v1_probabilities": {
+          "glioma": 0.8239607810974121,
+          "meningioma": 0.03330555930733681,
+          "notumor": 0.06535584479570389,
+          "pituitary": 0.07737790048122406
+        },
+        "v1_raw_probs": [
+          0.8239607810974121,
+          0.03330555930733681,
+          0.06535584479570389,
+          0.07737790048122406
+        ],
+        "v1_latency_ms": 18.87,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9819,
+        "v2_probabilities": {
+          "glioma": 0.9818741083145142,
+          "meningioma": 0.00816729199141264,
+          "notumor": 0.00950713362544775,
+          "pituitary": 0.00045146007323637605
+        },
+        "v2_raw_probs": [
+          0.9818741083145142,
+          0.00816729199141264,
+          0.00950713362544775,
+          0.00045146007323637605
+        ],
+        "v2_latency_ms": 19.21,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 8467,
+          "lesion_area_percentage": 16.87
+        },
+        "v2_uncertainty": {
+          "entropy": 0.105,
+          "margin": 0.9724,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 35.76,
+          "std_intensity": 49.61
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P016_meningioma_T2_FLAIR.jpg",
+        "ground_truth": "meningioma",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.9387,
+        "v1_probabilities": {
+          "glioma": 0.9386632442474365,
+          "meningioma": 0.045281268656253815,
+          "notumor": 0.010868318378925323,
+          "pituitary": 0.0051871235482394695
+        },
+        "v1_raw_probs": [
+          0.9386632442474365,
+          0.045281268656253815,
+          0.010868318378925323,
+          0.0051871235482394695
+        ],
+        "v1_latency_ms": 18.87,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.9961,
+        "v2_probabilities": {
+          "glioma": 0.0024845595471560955,
+          "meningioma": 0.9961362481117249,
+          "notumor": 0.001006948295980692,
+          "pituitary": 0.00037219858495518565
+        },
+        "v2_raw_probs": [
+          0.0024845595471560955,
+          0.9961362481117249,
+          0.001006948295980692,
+          0.00037219858495518565
+        ],
+        "v2_latency_ms": 19.21,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 16183,
+          "lesion_area_percentage": 32.25
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0286,
+          "margin": 0.9937,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 39.49,
+          "std_intensity": 61.34
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P017_meningioma_Non_contrast_T1.jpg",
+        "ground_truth": "meningioma",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.7516,
+        "v1_probabilities": {
+          "glioma": 0.06461233645677567,
+          "meningioma": 0.047511495649814606,
+          "notumor": 0.751580536365509,
+          "pituitary": 0.13629566133022308
+        },
+        "v1_raw_probs": [
+          0.06461233645677567,
+          0.047511495649814606,
+          0.751580536365509,
+          0.13629566133022308
+        ],
+        "v1_latency_ms": 16.57,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.985,
+        "v2_probabilities": {
+          "glioma": 0.005783690605312586,
+          "meningioma": 0.9849575757980347,
+          "notumor": 0.0005360161303542554,
+          "pituitary": 0.008722753264009953
+        },
+        "v2_raw_probs": [
+          0.005783690605312586,
+          0.9849575757980347,
+          0.0005360161303542554,
+          0.008722753264009953
+        ],
+        "v2_latency_ms": 17.45,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 26456,
+          "lesion_area_percentage": 52.73
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0901,
+          "margin": 0.9762,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 55.45,
+          "std_intensity": 36.6
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P018_meningioma_Proton_Density_(PD).jpg",
+        "ground_truth": "meningioma",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.6578,
+        "v1_probabilities": {
+          "glioma": 0.011800989508628845,
+          "meningioma": 0.30720555782318115,
+          "notumor": 0.023188790306448936,
+          "pituitary": 0.6578047275543213
+        },
+        "v1_raw_probs": [
+          0.011800989508628845,
+          0.30720555782318115,
+          0.023188790306448936,
+          0.6578047275543213
+        ],
+        "v1_latency_ms": 16.57,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.9829,
+        "v2_probabilities": {
+          "glioma": 0.006399000994861126,
+          "meningioma": 0.9828827977180481,
+          "notumor": 0.00022790873481426388,
+          "pituitary": 0.010490262880921364
+        },
+        "v2_raw_probs": [
+          0.006399000994861126,
+          0.9828827977180481,
+          0.00022790873481426388,
+          0.010490262880921364
+        ],
+        "v2_latency_ms": 17.45,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 27569,
+          "lesion_area_percentage": 54.94
+        },
+        "v2_uncertainty": {
+          "entropy": 0.099,
+          "margin": 0.9724,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 74.52,
+          "std_intensity": 44.5
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P019_meningioma_T2_weighted_FSE.jpg",
+        "ground_truth": "meningioma",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.9692,
+        "v1_probabilities": {
+          "glioma": 0.0016036879969760776,
+          "meningioma": 0.02804916352033615,
+          "notumor": 0.0011663351906463504,
+          "pituitary": 0.9691808223724365
+        },
+        "v1_raw_probs": [
+          0.0016036879969760776,
+          0.02804916352033615,
+          0.0011663351906463504,
+          0.9691808223724365
+        ],
+        "v1_latency_ms": 16.57,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.496,
+        "v2_probabilities": {
+          "glioma": 0.005341634154319763,
+          "meningioma": 0.49533843994140625,
+          "notumor": 0.4960464537143707,
+          "pituitary": 0.0032733678817749023
+        },
+        "v2_raw_probs": [
+          0.005341634154319763,
+          0.49533843994140625,
+          0.4960464537143707,
+          0.0032733678817749023
+        ],
+        "v2_latency_ms": 17.45,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 6511,
+          "lesion_area_percentage": 12.98
+        },
+        "v2_uncertainty": {
+          "entropy": 0.7424,
+          "margin": 0.0007,
+          "reliability_label": "UNCERTAIN_BORDERLINE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 50.44,
+          "std_intensity": 54.69
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P020_meningioma_T2_FLAIR.jpg",
+        "ground_truth": "meningioma",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.8936,
+        "v1_probabilities": {
+          "glioma": 0.06570392102003098,
+          "meningioma": 0.03961798548698425,
+          "notumor": 0.8936213850975037,
+          "pituitary": 0.001056743785738945
+        },
+        "v1_raw_probs": [
+          0.06570392102003098,
+          0.03961798548698425,
+          0.8936213850975037,
+          0.001056743785738945
+        ],
+        "v1_latency_ms": 16.57,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.8978,
+        "v2_probabilities": {
+          "glioma": 0.897809624671936,
+          "meningioma": 0.0879075899720192,
+          "notumor": 0.013837121427059174,
+          "pituitary": 0.00044562164111994207
+        },
+        "v2_raw_probs": [
+          0.897809624671936,
+          0.0879075899720192,
+          0.013837121427059174,
+          0.00044562164111994207
+        ],
+        "v2_latency_ms": 17.45,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 11237,
+          "lesion_area_percentage": 22.4
+        },
+        "v2_uncertainty": {
+          "entropy": 0.3732,
+          "margin": 0.8099,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 31.89,
+          "std_intensity": 51.28
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P021_notumor_T2_weighted_FSE.jpg",
+        "ground_truth": "notumor",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.9946,
+        "v1_probabilities": {
+          "glioma": 0.004324840381741524,
+          "meningioma": 0.0009168871911242604,
+          "notumor": 0.9946255087852478,
+          "pituitary": 0.0001328395592281595
+        },
+        "v1_raw_probs": [
+          0.004324840381741524,
+          0.0009168871911242604,
+          0.9946255087852478,
+          0.0001328395592281595
+        ],
+        "v1_latency_ms": 16.13,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9829,
+        "v2_probabilities": {
+          "glioma": 0.016415497288107872,
+          "meningioma": 0.0006542280316352844,
+          "notumor": 0.982893168926239,
+          "pituitary": 3.7149984564166516e-05
+        },
+        "v2_raw_probs": [
+          0.016415497288107872,
+          0.0006542280316352844,
+          0.982893168926239,
+          3.7149984564166516e-05
+        ],
+        "v2_latency_ms": 16.23,
+        "v2_segmentation": {
+          "lesion_detected": false,
+          "lesion_mask_pixels": 16,
+          "lesion_area_percentage": 0.03
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0896,
+          "margin": 0.9665,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 43.61,
+          "std_intensity": 69.98
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P022_notumor_T2_FLAIR.jpg",
+        "ground_truth": "notumor",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.9997,
+        "v1_probabilities": {
+          "glioma": 5.272764974506572e-05,
+          "meningioma": 0.0002484202850610018,
+          "notumor": 0.9996823072433472,
+          "pituitary": 1.6596712157479487e-05
+        },
+        "v1_raw_probs": [
+          5.272764974506572e-05,
+          0.0002484202850610018,
+          0.9996823072433472,
+          1.6596712157479487e-05
+        ],
+        "v1_latency_ms": 16.13,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9995,
+        "v2_probabilities": {
+          "glioma": 1.5354828065028414e-05,
+          "meningioma": 0.000488882593344897,
+          "notumor": 0.9994851350784302,
+          "pituitary": 1.0639681022439618e-05
+        },
+        "v2_raw_probs": [
+          1.5354828065028414e-05,
+          0.000488882593344897,
+          0.9994851350784302,
+          1.0639681022439618e-05
+        ],
+        "v2_latency_ms": 16.23,
+        "v2_segmentation": {
+          "lesion_detected": false,
+          "lesion_mask_pixels": 0,
+          "lesion_area_percentage": 0.0
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0045,
+          "margin": 0.999,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 59.32,
+          "std_intensity": 58.91
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P023_notumor_Non_contrast_T1.jpg",
+        "ground_truth": "notumor",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.991,
+        "v1_probabilities": {
+          "glioma": 0.000882317777723074,
+          "meningioma": 0.008120229467749596,
+          "notumor": 0.9909561276435852,
+          "pituitary": 4.1323928599013016e-05
+        },
+        "v1_raw_probs": [
+          0.000882317777723074,
+          0.008120229467749596,
+          0.9909561276435852,
+          4.1323928599013016e-05
+        ],
+        "v1_latency_ms": 16.13,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9999,
+        "v2_probabilities": {
+          "glioma": 1.3045294508629013e-05,
+          "meningioma": 7.042878132779151e-05,
+          "notumor": 0.9999099969863892,
+          "pituitary": 6.613682216993766e-06
+        },
+        "v2_raw_probs": [
+          1.3045294508629013e-05,
+          7.042878132779151e-05,
+          0.9999099969863892,
+          6.613682216993766e-06
+        ],
+        "v2_latency_ms": 16.23,
+        "v2_segmentation": {
+          "lesion_detected": false,
+          "lesion_mask_pixels": 0,
+          "lesion_area_percentage": 0.0
+        },
+        "v2_uncertainty": {
+          "entropy": 0.001,
+          "margin": 0.9998,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 65.18,
+          "std_intensity": 46.3
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P024_notumor_Proton_Density_(PD).jpg",
+        "ground_truth": "notumor",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.9999,
+        "v1_probabilities": {
+          "glioma": 7.628931052749977e-05,
+          "meningioma": 6.930194649612531e-05,
+          "notumor": 0.9998533725738525,
+          "pituitary": 1.0582209597487235e-06
+        },
+        "v1_raw_probs": [
+          7.628931052749977e-05,
+          6.930194649612531e-05,
+          0.9998533725738525,
+          1.0582209597487235e-06
+        ],
+        "v1_latency_ms": 16.13,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9998,
+        "v2_probabilities": {
+          "glioma": 7.861212361603975e-05,
+          "meningioma": 0.00015467742923647165,
+          "notumor": 0.9997609257698059,
+          "pituitary": 5.7990782806882635e-06
+        },
+        "v2_raw_probs": [
+          7.861212361603975e-05,
+          0.00015467742923647165,
+          0.9997609257698059,
+          5.7990782806882635e-06
+        ],
+        "v2_latency_ms": 16.23,
+        "v2_segmentation": {
+          "lesion_detected": false,
+          "lesion_mask_pixels": 6,
+          "lesion_area_percentage": 0.01
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0024,
+          "margin": 0.9996,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 55.63,
+          "std_intensity": 40.64
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P025_notumor_T2_weighted_FSE.jpg",
+        "ground_truth": "notumor",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.6175,
+        "v1_probabilities": {
+          "glioma": 0.21802781522274017,
+          "meningioma": 0.0025478173047304153,
+          "notumor": 0.6174521446228027,
+          "pituitary": 0.16197222471237183
+        },
+        "v1_raw_probs": [
+          0.21802781522274017,
+          0.0025478173047304153,
+          0.6174521446228027,
+          0.16197222471237183
+        ],
+        "v1_latency_ms": 15.44,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9959,
+        "v2_probabilities": {
+          "glioma": 9.120522008743137e-06,
+          "meningioma": 0.004006479866802692,
+          "notumor": 0.9958751797676086,
+          "pituitary": 0.00010922412184299901
+        },
+        "v2_raw_probs": [
+          9.120522008743137e-06,
+          0.004006479866802692,
+          0.9958751797676086,
+          0.00010922412184299901
+        ],
+        "v2_latency_ms": 9.37,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 236,
+          "lesion_area_percentage": 0.47
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0273,
+          "margin": 0.9919,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": true,
+          "mean_intensity": 140.6,
+          "std_intensity": 67.05
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P026_notumor_T2_FLAIR.jpg",
+        "ground_truth": "notumor",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.9876,
+        "v1_probabilities": {
+          "glioma": 0.004707518965005875,
+          "meningioma": 0.007286306470632553,
+          "notumor": 0.9875668287277222,
+          "pituitary": 0.0004393241251818836
+        },
+        "v1_raw_probs": [
+          0.004707518965005875,
+          0.007286306470632553,
+          0.9875668287277222,
+          0.0004393241251818836
+        ],
+        "v1_latency_ms": 15.44,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9999,
+        "v2_probabilities": {
+          "glioma": 1.5291860108845867e-05,
+          "meningioma": 9.681173105491325e-05,
+          "notumor": 0.9998818635940552,
+          "pituitary": 6.0105148804723285e-06
+        },
+        "v2_raw_probs": [
+          1.5291860108845867e-05,
+          9.681173105491325e-05,
+          0.9998818635940552,
+          6.0105148804723285e-06
+        ],
+        "v2_latency_ms": 9.37,
+        "v2_segmentation": {
+          "lesion_detected": false,
+          "lesion_mask_pixels": 0,
+          "lesion_area_percentage": 0.0
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0013,
+          "margin": 0.9998,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 38.46,
+          "std_intensity": 52.34
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P027_notumor_Non_contrast_T1.jpg",
+        "ground_truth": "notumor",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.9999,
+        "v1_probabilities": {
+          "glioma": 4.224139411235228e-05,
+          "meningioma": 7.767346687614918e-06,
+          "notumor": 0.9999487400054932,
+          "pituitary": 1.1375260555723798e-06
+        },
+        "v1_raw_probs": [
+          4.224139411235228e-05,
+          7.767346687614918e-06,
+          0.9999487400054932,
+          1.1375260555723798e-06
+        ],
+        "v1_latency_ms": 15.44,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9995,
+        "v2_probabilities": {
+          "glioma": 0.00010108931746799499,
+          "meningioma": 0.0004363609477877617,
+          "notumor": 0.9994514584541321,
+          "pituitary": 1.106392483052332e-05
+        },
+        "v2_raw_probs": [
+          0.00010108931746799499,
+          0.0004363609477877617,
+          0.9994514584541321,
+          1.106392483052332e-05
+        ],
+        "v2_latency_ms": 9.37,
+        "v2_segmentation": {
+          "lesion_detected": false,
+          "lesion_mask_pixels": 28,
+          "lesion_area_percentage": 0.06
+        },
+        "v2_uncertainty": {
+          "entropy": 0.005,
+          "margin": 0.999,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 55.94,
+          "std_intensity": 53.91
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P028_notumor_Proton_Density_(PD).jpg",
+        "ground_truth": "notumor",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.8639,
+        "v1_probabilities": {
+          "glioma": 0.0002148789499187842,
+          "meningioma": 0.13552790880203247,
+          "notumor": 0.8639211058616638,
+          "pituitary": 0.00033616196014918387
+        },
+        "v1_raw_probs": [
+          0.0002148789499187842,
+          0.13552790880203247,
+          0.8639211058616638,
+          0.00033616196014918387
+        ],
+        "v1_latency_ms": 15.44,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9999,
+        "v2_probabilities": {
+          "glioma": 3.8155044421728235e-06,
+          "meningioma": 0.00012715747288893908,
+          "notumor": 0.9998596906661987,
+          "pituitary": 9.288708497479092e-06
+        },
+        "v2_raw_probs": [
+          3.8155044421728235e-06,
+          0.00012715747288893908,
+          0.9998596906661987,
+          9.288708497479092e-06
+        ],
+        "v2_latency_ms": 9.37,
+        "v2_segmentation": {
+          "lesion_detected": false,
+          "lesion_mask_pixels": 0,
+          "lesion_area_percentage": 0.0
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0014,
+          "margin": 0.9997,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": true,
+          "mean_intensity": 137.39,
+          "std_intensity": 71.06
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P029_notumor_T2_weighted_FSE.jpg",
+        "ground_truth": "notumor",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.99,
+        "v1_probabilities": {
+          "glioma": 0.0003585629165172577,
+          "meningioma": 0.006284704897552729,
+          "notumor": 0.990001916885376,
+          "pituitary": 0.0033547431230545044
+        },
+        "v1_raw_probs": [
+          0.0003585629165172577,
+          0.006284704897552729,
+          0.990001916885376,
+          0.0033547431230545044
+        ],
+        "v1_latency_ms": 16.39,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9999,
+        "v2_probabilities": {
+          "glioma": 4.639780854631681e-06,
+          "meningioma": 0.00010444552026456222,
+          "notumor": 0.9998821020126343,
+          "pituitary": 8.85969348018989e-06
+        },
+        "v2_raw_probs": [
+          4.639780854631681e-06,
+          0.00010444552026456222,
+          0.9998821020126343,
+          8.85969348018989e-06
+        ],
+        "v2_latency_ms": 18.55,
+        "v2_segmentation": {
+          "lesion_detected": false,
+          "lesion_mask_pixels": 0,
+          "lesion_area_percentage": 0.0
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0012,
+          "margin": 0.9998,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": true,
+          "mean_intensity": 109.7,
+          "std_intensity": 80.4
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P030_notumor_T2_FLAIR.jpg",
+        "ground_truth": "notumor",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.998,
+        "v1_probabilities": {
+          "glioma": 0.0012471065856516361,
+          "meningioma": 0.0002297595638083294,
+          "notumor": 0.9979982972145081,
+          "pituitary": 0.0005247297813184559
+        },
+        "v1_raw_probs": [
+          0.0012471065856516361,
+          0.0002297595638083294,
+          0.9979982972145081,
+          0.0005247297813184559
+        ],
+        "v1_latency_ms": 16.39,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9997,
+        "v2_probabilities": {
+          "glioma": 5.3076280892128125e-05,
+          "meningioma": 0.00026020381483249366,
+          "notumor": 0.9996768236160278,
+          "pituitary": 9.901839803205803e-06
+        },
+        "v2_raw_probs": [
+          5.3076280892128125e-05,
+          0.00026020381483249366,
+          0.9996768236160278,
+          9.901839803205803e-06
+        ],
+        "v2_latency_ms": 18.55,
+        "v2_segmentation": {
+          "lesion_detected": false,
+          "lesion_mask_pixels": 26,
+          "lesion_area_percentage": 0.05
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0031,
+          "margin": 0.9994,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 45.39,
+          "std_intensity": 51.54
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P031_pituitary_T2_weighted_FSE.jpg",
+        "ground_truth": "pituitary",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.9877,
+        "v1_probabilities": {
+          "glioma": 0.003779914230108261,
+          "meningioma": 0.001206728396937251,
+          "notumor": 0.007313344161957502,
+          "pituitary": 0.9876999855041504
+        },
+        "v1_raw_probs": [
+          0.003779914230108261,
+          0.001206728396937251,
+          0.007313344161957502,
+          0.9876999855041504
+        ],
+        "v1_latency_ms": 16.39,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.4505,
+        "v2_probabilities": {
+          "glioma": 0.01526083704084158,
+          "meningioma": 0.26984962821006775,
+          "notumor": 0.4505462944507599,
+          "pituitary": 0.2643432319164276
+        },
+        "v2_raw_probs": [
+          0.01526083704084158,
+          0.26984962821006775,
+          0.4505462944507599,
+          0.2643432319164276
+        ],
+        "v2_latency_ms": 18.55,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 15627,
+          "lesion_area_percentage": 31.14
+        },
+        "v2_uncertainty": {
+          "entropy": 1.1282,
+          "margin": 0.1807,
+          "reliability_label": "UNCERTAIN_BORDERLINE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 63.58,
+          "std_intensity": 53.89
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P032_pituitary_T2_FLAIR.jpg",
+        "ground_truth": "pituitary",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.594,
+        "v1_probabilities": {
+          "glioma": 0.05142794921994209,
+          "meningioma": 0.13857612013816833,
+          "notumor": 0.21601858735084534,
+          "pituitary": 0.5939773321151733
+        },
+        "v1_raw_probs": [
+          0.05142794921994209,
+          0.13857612013816833,
+          0.21601858735084534,
+          0.5939773321151733
+        ],
+        "v1_latency_ms": 16.39,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9987,
+        "v2_probabilities": {
+          "glioma": 1.6985197362373583e-05,
+          "meningioma": 0.0006906130583956838,
+          "notumor": 0.0006386979948729277,
+          "pituitary": 0.9986536502838135
+        },
+        "v2_raw_probs": [
+          1.6985197362373583e-05,
+          0.0006906130583956838,
+          0.0006386979948729277,
+          0.9986536502838135
+        ],
+        "v2_latency_ms": 18.55,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 31163,
+          "lesion_area_percentage": 62.11
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0113,
+          "margin": 0.998,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 71.43,
+          "std_intensity": 60.07
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P033_pituitary_Non_contrast_T1.jpg",
+        "ground_truth": "pituitary",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.8049,
+        "v1_probabilities": {
+          "glioma": 0.0017182290321215987,
+          "meningioma": 0.15287549793720245,
+          "notumor": 0.8049174547195435,
+          "pituitary": 0.04048875719308853
+        },
+        "v1_raw_probs": [
+          0.0017182290321215987,
+          0.15287549793720245,
+          0.8049174547195435,
+          0.04048875719308853
+        ],
+        "v1_latency_ms": 17.24,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9982,
+        "v2_probabilities": {
+          "glioma": 3.618312985054217e-05,
+          "meningioma": 0.0016219648532569408,
+          "notumor": 0.0001734606921672821,
+          "pituitary": 0.9981683492660522
+        },
+        "v2_raw_probs": [
+          3.618312985054217e-05,
+          0.0016219648532569408,
+          0.0001734606921672821,
+          0.9981683492660522
+        ],
+        "v2_latency_ms": 17.7,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 30401,
+          "lesion_area_percentage": 60.59
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0141,
+          "margin": 0.9965,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 60.97,
+          "std_intensity": 30.88
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P034_pituitary_Proton_Density_(PD).jpg",
+        "ground_truth": "pituitary",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.6427,
+        "v1_probabilities": {
+          "glioma": 0.0044510927982628345,
+          "meningioma": 0.0721592828631401,
+          "notumor": 0.6427273154258728,
+          "pituitary": 0.2806622087955475
+        },
+        "v1_raw_probs": [
+          0.0044510927982628345,
+          0.0721592828631401,
+          0.6427273154258728,
+          0.2806622087955475
+        ],
+        "v1_latency_ms": 17.24,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9849,
+        "v2_probabilities": {
+          "glioma": 6.154479342512786e-05,
+          "meningioma": 0.01422745268791914,
+          "notumor": 0.0008284688228741288,
+          "pituitary": 0.9848825335502625
+        },
+        "v2_raw_probs": [
+          6.154479342512786e-05,
+          0.01422745268791914,
+          0.0008284688228741288,
+          0.9848825335502625
+        ],
+        "v2_latency_ms": 17.7,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 29378,
+          "lesion_area_percentage": 58.55
+        },
+        "v2_uncertainty": {
+          "entropy": 0.082,
+          "margin": 0.9707,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 72.55,
+          "std_intensity": 37.42
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P035_pituitary_T2_weighted_FSE.jpg",
+        "ground_truth": "pituitary",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.9352,
+        "v1_probabilities": {
+          "glioma": 0.04812997207045555,
+          "meningioma": 0.015422607772052288,
+          "notumor": 0.001285143312998116,
+          "pituitary": 0.9351623058319092
+        },
+        "v1_raw_probs": [
+          0.04812997207045555,
+          0.015422607772052288,
+          0.001285143312998116,
+          0.9351623058319092
+        ],
+        "v1_latency_ms": 17.24,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.6899,
+        "v2_probabilities": {
+          "glioma": 0.0086702024564147,
+          "meningioma": 0.2656622529029846,
+          "notumor": 0.035742148756980896,
+          "pituitary": 0.6899253726005554
+        },
+        "v2_raw_probs": [
+          0.0086702024564147,
+          0.2656622529029846,
+          0.035742148756980896,
+          0.6899253726005554
+        ],
+        "v2_latency_ms": 17.7,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 14610,
+          "lesion_area_percentage": 29.12
+        },
+        "v2_uncertainty": {
+          "entropy": 0.7685,
+          "margin": 0.4243,
+          "reliability_label": "UNCERTAIN_BORDERLINE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 61.37,
+          "std_intensity": 52.48
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P036_pituitary_T2_FLAIR.jpg",
+        "ground_truth": "pituitary",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.4981,
+        "v1_probabilities": {
+          "glioma": 0.08574017137289047,
+          "meningioma": 0.36145541071891785,
+          "notumor": 0.05473676323890686,
+          "pituitary": 0.49806761741638184
+        },
+        "v1_raw_probs": [
+          0.08574017137289047,
+          0.36145541071891785,
+          0.05473676323890686,
+          0.49806761741638184
+        ],
+        "v1_latency_ms": 17.24,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9949,
+        "v2_probabilities": {
+          "glioma": 2.6431245714775287e-05,
+          "meningioma": 0.0032104181591421366,
+          "notumor": 0.0018917954294010997,
+          "pituitary": 0.9948713779449463
+        },
+        "v2_raw_probs": [
+          2.6431245714775287e-05,
+          0.0032104181591421366,
+          0.0018917954294010997,
+          0.9948713779449463
+        ],
+        "v2_latency_ms": 17.7,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 27213,
+          "lesion_area_percentage": 54.24
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0357,
+          "margin": 0.9917,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 42.03,
+          "std_intensity": 45.6
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P037_pituitary_Non_contrast_T1.jpg",
+        "ground_truth": "pituitary",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.6862,
+        "v1_probabilities": {
+          "glioma": 0.003358533140271902,
+          "meningioma": 0.08991774171590805,
+          "notumor": 0.6861764788627625,
+          "pituitary": 0.22054725885391235
+        },
+        "v1_raw_probs": [
+          0.003358533140271902,
+          0.08991774171590805,
+          0.6861764788627625,
+          0.22054725885391235
+        ],
+        "v1_latency_ms": 15.65,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9631,
+        "v2_probabilities": {
+          "glioma": 0.0010205763392150402,
+          "meningioma": 0.0338461697101593,
+          "notumor": 0.002028813585639,
+          "pituitary": 0.9631044268608093
+        },
+        "v2_raw_probs": [
+          0.0010205763392150402,
+          0.0338461697101593,
+          0.002028813585639,
+          0.9631044268608093
+        ],
+        "v2_latency_ms": 14.19,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 27422,
+          "lesion_area_percentage": 54.65
+        },
+        "v2_uncertainty": {
+          "entropy": 0.1704,
+          "margin": 0.9293,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": true,
+          "mean_intensity": 50.51,
+          "std_intensity": 23.73
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P038_pituitary_Proton_Density_(PD).jpg",
+        "ground_truth": "pituitary",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.403,
+        "v1_probabilities": {
+          "glioma": 0.007622759323567152,
+          "meningioma": 0.26524817943573,
+          "notumor": 0.40303292870521545,
+          "pituitary": 0.3240962028503418
+        },
+        "v1_raw_probs": [
+          0.007622759323567152,
+          0.26524817943573,
+          0.40303292870521545,
+          0.3240962028503418
+        ],
+        "v1_latency_ms": 15.65,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.998,
+        "v2_probabilities": {
+          "glioma": 8.205072663258761e-05,
+          "meningioma": 0.001414796686731279,
+          "notumor": 0.0005060451221652329,
+          "pituitary": 0.997996985912323
+        },
+        "v2_raw_probs": [
+          8.205072663258761e-05,
+          0.001414796686731279,
+          0.0005060451221652329,
+          0.997996985912323
+        ],
+        "v2_latency_ms": 14.19,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 28087,
+          "lesion_area_percentage": 55.98
+        },
+        "v2_uncertainty": {
+          "entropy": 0.0159,
+          "margin": 0.9966,
+          "reliability_label": "HIGH_CONFIDENCE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 71.59,
+          "std_intensity": 35.15
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P039_pituitary_T2_weighted_FSE.jpg",
+        "ground_truth": "pituitary",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.4978,
+        "v1_probabilities": {
+          "glioma": 0.49781909584999084,
+          "meningioma": 0.12129335850477219,
+          "notumor": 0.028002077713608742,
+          "pituitary": 0.35288548469543457
+        },
+        "v1_raw_probs": [
+          0.49781909584999084,
+          0.12129335850477219,
+          0.028002077713608742,
+          0.35288548469543457
+        ],
+        "v1_latency_ms": 15.65,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.3738,
+        "v2_probabilities": {
+          "glioma": 0.12120039016008377,
+          "meningioma": 0.37377581000328064,
+          "notumor": 0.278387188911438,
+          "pituitary": 0.226636603474617
+        },
+        "v2_raw_probs": [
+          0.12120039016008377,
+          0.37377581000328064,
+          0.278387188911438,
+          0.226636603474617
+        ],
+        "v2_latency_ms": 14.19,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 15858,
+          "lesion_area_percentage": 31.6
+        },
+        "v2_uncertainty": {
+          "entropy": 1.316,
+          "margin": 0.0954,
+          "reliability_label": "UNCERTAIN_BORDERLINE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 35.54,
+          "std_intensity": 48.76
+        }
+      },
+      {
+        "filename": "HMS-OASIS-P040_pituitary_T2_FLAIR.jpg",
+        "ground_truth": "pituitary",
+        "dataset_source": "dataset_b_hms_oasis",
+        "study_id": null,
+        "v1_prediction": "meningioma",
+        "v1_confidence": 0.4766,
+        "v1_probabilities": {
+          "glioma": 0.030124543234705925,
+          "meningioma": 0.47656917572021484,
+          "notumor": 0.10853715240955353,
+          "pituitary": 0.384769082069397
+        },
+        "v1_raw_probs": [
+          0.030124543234705925,
+          0.47656917572021484,
+          0.10853715240955353,
+          0.384769082069397
+        ],
+        "v1_latency_ms": 15.65,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.6159,
+        "v2_probabilities": {
+          "glioma": 0.002462751464918256,
+          "meningioma": 0.33102571964263916,
+          "notumor": 0.05059658735990524,
+          "pituitary": 0.6159149408340454
+        },
+        "v2_raw_probs": [
+          0.002462751464918256,
+          0.33102571964263916,
+          0.05059658735990524,
+          0.6159149408340454
+        ],
+        "v2_latency_ms": 14.19,
+        "v2_segmentation": {
+          "lesion_detected": true,
+          "lesion_mask_pixels": 21244,
+          "lesion_area_percentage": 42.34
+        },
+        "v2_uncertainty": {
+          "entropy": 0.8302,
+          "margin": 0.2849,
+          "reliability_label": "UNCERTAIN_BORDERLINE"
+        },
+        "v2_domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 32.21,
+          "std_intensity": 39.39
+        }
+      }
+    ]
+  }
+}

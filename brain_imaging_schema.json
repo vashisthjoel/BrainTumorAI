@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://braintumorai.org/schemas/brain_imaging_schema.json",
+  "title": "BrainImagingMetadataRecord",
+  "description": "JSON Schema Draft 2020-12 for individual brain imaging metadata records across multiple modalities (MRI, CT, PET, Pathology), preserving clinical provenance without automated diagnosis inference.",
+  "type": "object",
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "description": "Unique identifier for this imaging record."
+    },
+    "patient_id": {
+      "type": ["string", "null"],
+      "description": "De-identified subject or patient identifier."
+    },
+    "study_id": {
+      "type": ["string", "null"],
+      "description": "Imaging exam or study session identifier."
+    },
+    "source_dataset": {
+      "type": ["string", "null"],
+      "description": "Name or origin of the originating dataset repository."
+    },
+    "modality": {
+      "type": "string",
+      "enum": [
+        "MRI",
+        "CT",
+        "PET",
+        "PATHOLOGY",
+        "OTHER"
+      ],
+      "description": "Acquisition modality."
+    },
+    "body_region": {
+      "type": ["string", "null"],
+      "description": "Anatomical region imaged (e.g., Brain, Head, Skull Base)."
+    },
+    "sequence": {
+      "type": ["string", "null"],
+      "description": "Imaging sequence or stain (e.g., T1, T1-CE, T2, FLAIR, Non-Contrast CT, H&E)."
+    },
+    "diagnosis": {
+      "type": ["string", "null"],
+      "description": "Clinically confirmed ground-truth diagnosis provided by originating dataset or pathology report."
+    },
+    "tumor_present": {
+      "type": ["boolean", "null"],
+      "description": "Binary ground-truth tumor presence flag (true/false/null if unverified)."
+    },
+    "tumor_type": {
+      "type": ["string", "null"],
+      "enum": [
+        "glioma",
+        "meningioma",
+        "pituitary",
+        "other_brain_tumor",
+        "no_tumor",
+        "unknown",
+        null
+      ],
+      "description": "Categorized tumor type as verified by source labels."
+    },
+    "tumor_location": {
+      "type": ["string", "array", "null"],
+      "items": { "type": "string" },
+      "description": "Documented anatomic lesion location (e.g., Frontal lobe, Sella turcica, Cerebellopontine angle)."
+    },
+    "laterality": {
+      "type": ["string", "null"],
+      "enum": [
+        "left",
+        "right",
+        "bilateral",
+        "midline",
+        "unknown",
+        null
+      ],
+      "description": "Lesion laterality."
+    },
+    "age": {
+      "type": ["number", "string", "null"],
+      "description": "Subject age at time of acquisition (numeric or binned/masked string)."
+    },
+    "sex": {
+      "type": ["string", "null"],
+      "enum": [
+        "M",
+        "F",
+        "male",
+        "female",
+        "other",
+        "unknown",
+        null
+      ],
+      "description": "Subject biological sex."
+    },
+    "edema": {
+      "type": ["boolean", "string", "null"],
+      "description": "Documented presence or grade of peritumoral edema."
+    },
+    "enhancement": {
+      "type": ["boolean", "string", "null"],
+      "description": "Documented contrast enhancement characteristic."
+    },
+    "mass_effect": {
+      "type": ["boolean", "string", "null"],
+      "description": "Documented presence of mass effect or herniation."
+    },
+    "tumor_size": {
+      "type": ["number", "string", "object", "null"],
+      "description": "Documented lesion dimensions or volume (e.g., mm, cm³, or bounding diameter)."
+    },
+    "mask_available": {
+      "type": ["boolean", "null"],
+      "description": "Indicates whether ground-truth segmentation mask is available."
+    },
+    "mask_path": {
+      "type": ["string", "null"],
+      "description": "Relative or absolute file path to segmentation mask."
+    },
+    "image_path": {
+      "type": ["string", "null"],
+      "description": "Relative or absolute file path to image file or volume."
+    },
+    "metadata_path": {
+      "type": ["string", "null"],
+      "description": "Path to additional raw metadata (e.g., DICOM header dump, JSON)."
+    },
+    "split": {
+      "type": ["string", "null"],
+      "enum": [
+        "train",
+        "val",
+        "test",
+        "external_validation",
+        "unassigned",
+        null
+      ],
+      "description": "Dataset partition split."
+    },
+    "license": {
+      "type": ["string", "null"],
+      "description": "Data usage license or data transfer agreement."
+    },
+    "source_url": {
+      "type": ["string", "null"],
+      "format": "uri",
+      "description": "Originating repository or download URI."
+    }
+  },
+  "required": [
+    "record_id",
+    "modality"
+  ],
+  "additionalProperties": true
+}

@@ -1,0 +1,3227 @@
+{
+  "dataset_a": {
+    "v1_metrics": {
+      "accuracy": 0.85,
+      "balanced_accuracy": 0.85,
+      "macro_precision": 0.8831,
+      "macro_recall": 0.85,
+      "macro_f1": 0.8274,
+      "per_class": {
+        "glioma": {
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1_score": 0.9523809523809523
+        },
+        "meningioma": {
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1_score": 0.5714285714285714
+        },
+        "notumor": {
+          "precision": 0.7142857142857143,
+          "recall": 1.0,
+          "f1_score": 0.8333333333333334
+        },
+        "pituitary": {
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1_score": 0.9523809523809523
+        }
+      },
+      "tumor_sensitivity": 0.8667,
+      "tumor_false_negatives": 4,
+      "total_tumor_cases": 30,
+      "mean_confidence": 0.8024,
+      "mean_entropy": 0.5207,
+      "uncertainty_flag_rate": 0.55,
+      "domain_shift_flag_rate": 0.05,
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          4,
+          4,
+          1
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          10
+        ]
+      ]
+    },
+    "v2_metrics": {
+      "accuracy": 0.95,
+      "balanced_accuracy": 0.95,
+      "macro_precision": 0.9523,
+      "macro_recall": 0.95,
+      "macro_f1": 0.9499,
+      "per_class": {
+        "glioma": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0
+        },
+        "meningioma": {
+          "precision": 0.9,
+          "recall": 0.9,
+          "f1_score": 0.9
+        },
+        "notumor": {
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1_score": 0.9523809523809523
+        },
+        "pituitary": {
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1_score": 0.9473684210526315
+        }
+      },
+      "tumor_sensitivity": 0.9667,
+      "tumor_false_negatives": 1,
+      "total_tumor_cases": 30,
+      "mean_confidence": 0.9531,
+      "mean_entropy": 0.1388,
+      "uncertainty_flag_rate": 0.1,
+      "domain_shift_flag_rate": 0.05,
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          9
+        ]
+      ]
+    },
+    "cases": [
+      {
+        "case_id": "TCIA-UCSF-P001",
+        "ground_truth": "glioma",
+        "ground_truth_display": "Glioma",
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.688,
+        "v1_probabilities": {
+          "Glioma": 0.688,
+          "Meningioma": 0.2256,
+          "No Tumor": 0.0162,
+          "Pituitary Tumor": 0.0702
+        },
+        "v1_entropy": 0.8463,
+        "v1_margin": 0.4625,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9908,
+        "v2_probabilities": {
+          "Glioma": 0.9908,
+          "Meningioma": 0.0068,
+          "No Tumor": 0.0004,
+          "Pituitary Tumor": 0.002
+        },
+        "v2_entropy": 0.0589,
+        "v2_margin": 0.9839,
+        "v2_lesion_pixels": 19427,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 28.27,
+          "std_intensity": 39.99,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Advanced Physiologic Imaging: Perfusion DSC-PWI, Diffusion ADC & Spectroscopy",
+        "artifact_image": "/mnt/d/PROJECTS/BRAINTUMORCLASSIFICATION2026/brain_tumor_ai_v2/evaluation/external_cases/TCIA-UCSF-P001_v1_v2_comparison.png"
+      },
+      {
+        "case_id": "TCIA-UCSF-P002",
+        "ground_truth": "glioma",
+        "ground_truth_display": "Glioma",
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.4979,
+        "v1_probabilities": {
+          "Glioma": 0.4979,
+          "Meningioma": 0.0422,
+          "No Tumor": 0.0246,
+          "Pituitary Tumor": 0.4353
+        },
+        "v1_entropy": 0.9339,
+        "v1_margin": 0.0626,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9932,
+        "v2_probabilities": {
+          "Glioma": 0.9932,
+          "Meningioma": 0.0013,
+          "No Tumor": 0.0003,
+          "Pituitary Tumor": 0.0053
+        },
+        "v2_entropy": 0.045,
+        "v2_margin": 0.9879,
+        "v2_lesion_pixels": 20209,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 26.4,
+          "std_intensity": 34.36,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Advanced Physiologic Imaging: Perfusion DSC-PWI, Diffusion ADC & Spectroscopy",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P003",
+        "ground_truth": "glioma",
+        "ground_truth_display": "Glioma",
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.849,
+        "v1_probabilities": {
+          "Glioma": 0.849,
+          "Meningioma": 0.0679,
+          "No Tumor": 0.0001,
+          "Pituitary Tumor": 0.083
+        },
+        "v1_entropy": 0.5292,
+        "v1_margin": 0.766,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9924,
+        "v2_probabilities": {
+          "Glioma": 0.9924,
+          "Meningioma": 0.0052,
+          "No Tumor": 0.0001,
+          "Pituitary Tumor": 0.0024
+        },
+        "v2_entropy": 0.0498,
+        "v2_margin": 0.9872,
+        "v2_lesion_pixels": 23478,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 33.53,
+          "std_intensity": 37.03,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Advanced Physiologic Imaging: Perfusion DSC-PWI, Diffusion ADC & Spectroscopy",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P004",
+        "ground_truth": "glioma",
+        "ground_truth_display": "Glioma",
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.968,
+        "v1_probabilities": {
+          "Glioma": 0.968,
+          "Meningioma": 0.0207,
+          "No Tumor": 0.003,
+          "Pituitary Tumor": 0.0083
+        },
+        "v1_entropy": 0.169,
+        "v1_margin": 0.9473,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9971,
+        "v2_probabilities": {
+          "Glioma": 0.9971,
+          "Meningioma": 0.0027,
+          "No Tumor": 0.0001,
+          "Pituitary Tumor": 0.0001
+        },
+        "v2_entropy": 0.0203,
+        "v2_margin": 0.9944,
+        "v2_lesion_pixels": 15506,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 26.84,
+          "std_intensity": 34.04,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Advanced Physiologic Imaging: Perfusion DSC-PWI, Diffusion ADC & Spectroscopy",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P005",
+        "ground_truth": "glioma",
+        "ground_truth_display": "Glioma",
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.9899,
+        "v1_probabilities": {
+          "Glioma": 0.9899,
+          "Meningioma": 0.006,
+          "No Tumor": 0.0001,
+          "Pituitary Tumor": 0.004
+        },
+        "v1_entropy": 0.0635,
+        "v1_margin": 0.9839,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9994,
+        "v2_probabilities": {
+          "Glioma": 0.9994,
+          "Meningioma": 0.0004,
+          "No Tumor": 0.0,
+          "Pituitary Tumor": 0.0001
+        },
+        "v2_entropy": 0.0051,
+        "v2_margin": 0.999,
+        "v2_lesion_pixels": 22705,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 30.79,
+          "std_intensity": 37.41,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Advanced Physiologic Imaging: Perfusion DSC-PWI, Diffusion ADC & Spectroscopy",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P006",
+        "ground_truth": "glioma",
+        "ground_truth_display": "Glioma",
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.8129,
+        "v1_probabilities": {
+          "Glioma": 0.8129,
+          "Meningioma": 0.1194,
+          "No Tumor": 0.0659,
+          "Pituitary Tumor": 0.0018
+        },
+        "v1_entropy": 0.6129,
+        "v1_margin": 0.6934,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9986,
+        "v2_probabilities": {
+          "Glioma": 0.9986,
+          "Meningioma": 0.0009,
+          "No Tumor": 0.0004,
+          "Pituitary Tumor": 0.0
+        },
+        "v2_entropy": 0.0116,
+        "v2_margin": 0.9977,
+        "v2_lesion_pixels": 13146,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 18.21,
+          "std_intensity": 30.17,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Advanced Physiologic Imaging: Perfusion DSC-PWI, Diffusion ADC & Spectroscopy",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P007",
+        "ground_truth": "glioma",
+        "ground_truth_display": "Glioma",
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.3937,
+        "v1_probabilities": {
+          "Glioma": 0.3937,
+          "Meningioma": 0.3428,
+          "No Tumor": 0.2061,
+          "Pituitary Tumor": 0.0574
+        },
+        "v1_entropy": 1.2236,
+        "v1_margin": 0.0509,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9158,
+        "v2_probabilities": {
+          "Glioma": 0.9158,
+          "Meningioma": 0.0823,
+          "No Tumor": 0.0018,
+          "Pituitary Tumor": 0.0002
+        },
+        "v2_entropy": 0.2989,
+        "v2_margin": 0.8335,
+        "v2_lesion_pixels": 13045,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 28.22,
+          "std_intensity": 33.41,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Advanced Physiologic Imaging: Perfusion DSC-PWI, Diffusion ADC & Spectroscopy",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P008",
+        "ground_truth": "glioma",
+        "ground_truth_display": "Glioma",
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.7022,
+        "v1_probabilities": {
+          "Glioma": 0.7022,
+          "Meningioma": 0.2626,
+          "No Tumor": 0.006,
+          "Pituitary Tumor": 0.0292
+        },
+        "v1_entropy": 0.7333,
+        "v1_margin": 0.4396,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.8903,
+        "v2_probabilities": {
+          "Glioma": 0.8903,
+          "Meningioma": 0.1091,
+          "No Tumor": 0.0003,
+          "Pituitary Tumor": 0.0003
+        },
+        "v2_entropy": 0.3503,
+        "v2_margin": 0.7812,
+        "v2_lesion_pixels": 21069,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 41.41,
+          "std_intensity": 48.02,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Advanced Physiologic Imaging: Perfusion DSC-PWI, Diffusion ADC & Spectroscopy",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P009",
+        "ground_truth": "glioma",
+        "ground_truth_display": "Glioma",
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.5585,
+        "v1_probabilities": {
+          "Glioma": 0.5585,
+          "Meningioma": 0.0773,
+          "No Tumor": 0.0163,
+          "Pituitary Tumor": 0.3479
+        },
+        "v1_entropy": 0.9576,
+        "v1_margin": 0.2105,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9927,
+        "v2_probabilities": {
+          "Glioma": 0.9927,
+          "Meningioma": 0.0056,
+          "No Tumor": 0.0001,
+          "Pituitary Tumor": 0.0016
+        },
+        "v2_entropy": 0.0475,
+        "v2_margin": 0.9871,
+        "v2_lesion_pixels": 21538,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 29.99,
+          "std_intensity": 36.62,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Advanced Physiologic Imaging: Perfusion DSC-PWI, Diffusion ADC & Spectroscopy",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P010",
+        "ground_truth": "glioma",
+        "ground_truth_display": "Glioma",
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.9776,
+        "v1_probabilities": {
+          "Glioma": 0.9776,
+          "Meningioma": 0.0159,
+          "No Tumor": 0.0009,
+          "Pituitary Tumor": 0.0055
+        },
+        "v1_entropy": 0.1232,
+        "v1_margin": 0.9617,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9979,
+        "v2_probabilities": {
+          "Glioma": 0.9979,
+          "Meningioma": 0.0014,
+          "No Tumor": 0.0001,
+          "Pituitary Tumor": 0.0007
+        },
+        "v2_entropy": 0.0168,
+        "v2_margin": 0.9965,
+        "v2_lesion_pixels": 23370,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 24.08,
+          "std_intensity": 30.01,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Advanced Physiologic Imaging: Perfusion DSC-PWI, Diffusion ADC & Spectroscopy",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P011",
+        "ground_truth": "meningioma",
+        "ground_truth_display": "Meningioma",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.7451,
+        "v1_probabilities": {
+          "Glioma": 0.0131,
+          "Meningioma": 0.232,
+          "No Tumor": 0.7451,
+          "Pituitary Tumor": 0.0099
+        },
+        "v1_entropy": 0.6605,
+        "v1_margin": 0.5131,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.8476,
+        "v2_probabilities": {
+          "Glioma": 0.1093,
+          "Meningioma": 0.8476,
+          "No Tumor": 0.0426,
+          "Pituitary Tumor": 0.0006
+        },
+        "v2_entropy": 0.5209,
+        "v2_margin": 0.7383,
+        "v2_lesion_pixels": 13891,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 63.22,
+          "std_intensity": 42.65,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Meningioma DNA Methylation Classes & Radiomic Grade Prediction",
+        "artifact_image": "/mnt/d/PROJECTS/BRAINTUMORCLASSIFICATION2026/brain_tumor_ai_v2/evaluation/external_cases/TCIA-UCSF-P011_v1_v2_comparison.png"
+      },
+      {
+        "case_id": "TCIA-UCSF-P012",
+        "ground_truth": "meningioma",
+        "ground_truth_display": "Meningioma",
+        "v1_prediction": "meningioma",
+        "v1_confidence": 0.3801,
+        "v1_probabilities": {
+          "Glioma": 0.2843,
+          "Meningioma": 0.3801,
+          "No Tumor": 0.1834,
+          "Pituitary Tumor": 0.1521
+        },
+        "v1_entropy": 1.3228,
+        "v1_margin": 0.0958,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.9854,
+        "v2_probabilities": {
+          "Glioma": 0.0006,
+          "Meningioma": 0.9854,
+          "No Tumor": 0.0125,
+          "Pituitary Tumor": 0.0016
+        },
+        "v2_entropy": 0.0836,
+        "v2_margin": 0.9729,
+        "v2_lesion_pixels": 17459,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 86.45,
+          "std_intensity": 66.61,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Meningioma DNA Methylation Classes & Radiomic Grade Prediction",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P013",
+        "ground_truth": "meningioma",
+        "ground_truth_display": "Meningioma",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.8274,
+        "v1_probabilities": {
+          "Glioma": 0.118,
+          "Meningioma": 0.0524,
+          "No Tumor": 0.8274,
+          "Pituitary Tumor": 0.0022
+        },
+        "v1_entropy": 0.5769,
+        "v1_margin": 0.7093,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.8124,
+        "v2_probabilities": {
+          "Glioma": 0.0291,
+          "Meningioma": 0.8124,
+          "No Tumor": 0.157,
+          "Pituitary Tumor": 0.0015
+        },
+        "v2_entropy": 0.5721,
+        "v2_margin": 0.6554,
+        "v2_lesion_pixels": 6900,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 33.07,
+          "std_intensity": 38.65,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Meningioma DNA Methylation Classes & Radiomic Grade Prediction",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P014",
+        "ground_truth": "meningioma",
+        "ground_truth_display": "Meningioma",
+        "v1_prediction": "meningioma",
+        "v1_confidence": 0.7384,
+        "v1_probabilities": {
+          "Glioma": 0.1771,
+          "Meningioma": 0.7384,
+          "No Tumor": 0.0015,
+          "Pituitary Tumor": 0.0831
+        },
+        "v1_entropy": 0.7468,
+        "v1_margin": 0.5613,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.9567,
+        "v2_probabilities": {
+          "Glioma": 0.0019,
+          "Meningioma": 0.9567,
+          "No Tumor": 0.0227,
+          "Pituitary Tumor": 0.0187
+        },
+        "v2_entropy": 0.2145,
+        "v2_margin": 0.934,
+        "v2_lesion_pixels": 25144,
+        "domain_shift": {
+          "is_domain_shifted": true,
+          "mean_intensity": 90.39,
+          "std_intensity": 69.55,
+          "status": "DOMAIN_SHIFT_FLAGGED",
+          "reasons": [
+            "Mean intensity anomaly (90.4)"
+          ]
+        },
+        "rag_top_concept": "Meningioma DNA Methylation Classes & Radiomic Grade Prediction",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P015",
+        "ground_truth": "meningioma",
+        "ground_truth_display": "Meningioma",
+        "v1_prediction": "meningioma",
+        "v1_confidence": 0.5747,
+        "v1_probabilities": {
+          "Glioma": 0.3298,
+          "Meningioma": 0.5747,
+          "No Tumor": 0.0031,
+          "Pituitary Tumor": 0.0924
+        },
+        "v1_entropy": 0.9223,
+        "v1_margin": 0.2449,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.9682,
+        "v2_probabilities": {
+          "Glioma": 0.0029,
+          "Meningioma": 0.9682,
+          "No Tumor": 0.0035,
+          "Pituitary Tumor": 0.0253
+        },
+        "v2_entropy": 0.1613,
+        "v2_margin": 0.9429,
+        "v2_lesion_pixels": 25389,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 76.08,
+          "std_intensity": 45.71,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Meningioma DNA Methylation Classes & Radiomic Grade Prediction",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P016",
+        "ground_truth": "meningioma",
+        "ground_truth_display": "Meningioma",
+        "v1_prediction": "meningioma",
+        "v1_confidence": 0.6914,
+        "v1_probabilities": {
+          "Glioma": 0.0002,
+          "Meningioma": 0.6914,
+          "No Tumor": 0.2993,
+          "Pituitary Tumor": 0.0091
+        },
+        "v1_entropy": 0.6606,
+        "v1_margin": 0.3922,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.9584,
+        "v2_probabilities": {
+          "Glioma": 0.0007,
+          "Meningioma": 0.9584,
+          "No Tumor": 0.0339,
+          "Pituitary Tumor": 0.007
+        },
+        "v2_entropy": 0.1952,
+        "v2_margin": 0.9246,
+        "v2_lesion_pixels": 14804,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 58.33,
+          "std_intensity": 50.14,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Meningioma DNA Methylation Classes & Radiomic Grade Prediction",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P017",
+        "ground_truth": "meningioma",
+        "ground_truth_display": "Meningioma",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.989,
+        "v1_probabilities": {
+          "Glioma": 0.0005,
+          "Meningioma": 0.0104,
+          "No Tumor": 0.989,
+          "Pituitary Tumor": 0.0002
+        },
+        "v1_entropy": 0.0637,
+        "v1_margin": 0.9786,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.942,
+        "v2_probabilities": {
+          "Glioma": 0.0004,
+          "Meningioma": 0.0576,
+          "No Tumor": 0.942,
+          "Pituitary Tumor": 0.0001
+        },
+        "v2_entropy": 0.2243,
+        "v2_margin": 0.8844,
+        "v2_lesion_pixels": 3979,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 87.68,
+          "std_intensity": 76.3,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P018",
+        "ground_truth": "meningioma",
+        "ground_truth_display": "Meningioma",
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.4651,
+        "v1_probabilities": {
+          "Glioma": 0.4651,
+          "Meningioma": 0.2854,
+          "No Tumor": 0.2192,
+          "Pituitary Tumor": 0.0303
+        },
+        "v1_entropy": 1.1524,
+        "v1_margin": 0.1797,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.9716,
+        "v2_probabilities": {
+          "Glioma": 0.0254,
+          "Meningioma": 0.9716,
+          "No Tumor": 0.0003,
+          "Pituitary Tumor": 0.0027
+        },
+        "v2_entropy": 0.1397,
+        "v2_margin": 0.9462,
+        "v2_lesion_pixels": 17939,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 32.86,
+          "std_intensity": 43.4,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Meningioma DNA Methylation Classes & Radiomic Grade Prediction",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P019",
+        "ground_truth": "meningioma",
+        "ground_truth_display": "Meningioma",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.5031,
+        "v1_probabilities": {
+          "Glioma": 0.086,
+          "Meningioma": 0.3837,
+          "No Tumor": 0.5031,
+          "Pituitary Tumor": 0.0272
+        },
+        "v1_entropy": 1.0221,
+        "v1_margin": 0.1194,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.9966,
+        "v2_probabilities": {
+          "Glioma": 0.0028,
+          "Meningioma": 0.9966,
+          "No Tumor": 0.0003,
+          "Pituitary Tumor": 0.0003
+        },
+        "v2_entropy": 0.0248,
+        "v2_margin": 0.9938,
+        "v2_lesion_pixels": 12268,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 31.1,
+          "std_intensity": 51.05,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Meningioma DNA Methylation Classes & Radiomic Grade Prediction",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P020",
+        "ground_truth": "meningioma",
+        "ground_truth_display": "Meningioma",
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.9869,
+        "v1_probabilities": {
+          "Glioma": 0.0063,
+          "Meningioma": 0.0068,
+          "No Tumor": 0.0,
+          "Pituitary Tumor": 0.9869
+        },
+        "v1_entropy": 0.0794,
+        "v1_margin": 0.98,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.6499,
+        "v2_probabilities": {
+          "Glioma": 0.0051,
+          "Meningioma": 0.6499,
+          "No Tumor": 0.0002,
+          "Pituitary Tumor": 0.3448
+        },
+        "v2_entropy": 0.6754,
+        "v2_margin": 0.3051,
+        "v2_lesion_pixels": 25074,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 42.36,
+          "std_intensity": 47.9,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Meningioma DNA Methylation Classes & Radiomic Grade Prediction",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P021",
+        "ground_truth": "notumor",
+        "ground_truth_display": "No Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.8473,
+        "v1_probabilities": {
+          "Glioma": 0.0007,
+          "Meningioma": 0.1496,
+          "No Tumor": 0.8473,
+          "Pituitary Tumor": 0.0023
+        },
+        "v1_entropy": 0.444,
+        "v1_margin": 0.6977,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9982,
+        "v2_probabilities": {
+          "Glioma": 0.0001,
+          "Meningioma": 0.0016,
+          "No Tumor": 0.9982,
+          "Pituitary Tumor": 0.0
+        },
+        "v2_entropy": 0.0136,
+        "v2_margin": 0.9966,
+        "v2_lesion_pixels": 0,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 44.97,
+          "std_intensity": 50.54,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": "/mnt/d/PROJECTS/BRAINTUMORCLASSIFICATION2026/brain_tumor_ai_v2/evaluation/external_cases/TCIA-UCSF-P021_v1_v2_comparison.png"
+      },
+      {
+        "case_id": "TCIA-UCSF-P022",
+        "ground_truth": "notumor",
+        "ground_truth_display": "No Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.9039,
+        "v1_probabilities": {
+          "Glioma": 0.0254,
+          "Meningioma": 0.0639,
+          "No Tumor": 0.9039,
+          "Pituitary Tumor": 0.0068
+        },
+        "v1_entropy": 0.3945,
+        "v1_margin": 0.84,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9728,
+        "v2_probabilities": {
+          "Glioma": 0.0101,
+          "Meningioma": 0.0169,
+          "No Tumor": 0.9728,
+          "Pituitary Tumor": 0.0002
+        },
+        "v2_entropy": 0.1441,
+        "v2_margin": 0.9559,
+        "v2_lesion_pixels": 87,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 32.5,
+          "std_intensity": 37.74,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P023",
+        "ground_truth": "notumor",
+        "ground_truth_display": "No Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.9008,
+        "v1_probabilities": {
+          "Glioma": 0.0782,
+          "Meningioma": 0.0074,
+          "No Tumor": 0.9008,
+          "Pituitary Tumor": 0.0136
+        },
+        "v1_entropy": 0.3882,
+        "v1_margin": 0.8225,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9995,
+        "v2_probabilities": {
+          "Glioma": 0.0001,
+          "Meningioma": 0.0003,
+          "No Tumor": 0.9995,
+          "Pituitary Tumor": 0.0
+        },
+        "v2_entropy": 0.0042,
+        "v2_margin": 0.9992,
+        "v2_lesion_pixels": 2,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 32.32,
+          "std_intensity": 38.16,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P024",
+        "ground_truth": "notumor",
+        "ground_truth_display": "No Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.852,
+        "v1_probabilities": {
+          "Glioma": 0.0106,
+          "Meningioma": 0.1302,
+          "No Tumor": 0.852,
+          "Pituitary Tumor": 0.0072
+        },
+        "v1_entropy": 0.4857,
+        "v1_margin": 0.7218,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9563,
+        "v2_probabilities": {
+          "Glioma": 0.0342,
+          "Meningioma": 0.0087,
+          "No Tumor": 0.9563,
+          "Pituitary Tumor": 0.0009
+        },
+        "v2_entropy": 0.2056,
+        "v2_margin": 0.9221,
+        "v2_lesion_pixels": 9986,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 55.81,
+          "std_intensity": 43.24,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P025",
+        "ground_truth": "notumor",
+        "ground_truth_display": "No Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.4923,
+        "v1_probabilities": {
+          "Glioma": 0.0836,
+          "Meningioma": 0.287,
+          "No Tumor": 0.4923,
+          "Pituitary Tumor": 0.1371
+        },
+        "v1_entropy": 1.187,
+        "v1_margin": 0.2053,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.995,
+        "v2_probabilities": {
+          "Glioma": 0.0002,
+          "Meningioma": 0.0047,
+          "No Tumor": 0.995,
+          "Pituitary Tumor": 0.0001
+        },
+        "v2_entropy": 0.0324,
+        "v2_margin": 0.9904,
+        "v2_lesion_pixels": 4685,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 28.55,
+          "std_intensity": 36.95,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P026",
+        "ground_truth": "notumor",
+        "ground_truth_display": "No Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.9662,
+        "v1_probabilities": {
+          "Glioma": 0.0016,
+          "Meningioma": 0.0319,
+          "No Tumor": 0.9662,
+          "Pituitary Tumor": 0.0002
+        },
+        "v1_entropy": 0.1554,
+        "v1_margin": 0.9343,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9995,
+        "v2_probabilities": {
+          "Glioma": 0.0,
+          "Meningioma": 0.0005,
+          "No Tumor": 0.9995,
+          "Pituitary Tumor": 0.0
+        },
+        "v2_entropy": 0.0048,
+        "v2_margin": 0.999,
+        "v2_lesion_pixels": 6,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 51.69,
+          "std_intensity": 31.28,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P027",
+        "ground_truth": "notumor",
+        "ground_truth_display": "No Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.9159,
+        "v1_probabilities": {
+          "Glioma": 0.0474,
+          "Meningioma": 0.0292,
+          "No Tumor": 0.9159,
+          "Pituitary Tumor": 0.0075
+        },
+        "v1_entropy": 0.3649,
+        "v1_margin": 0.8684,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9996,
+        "v2_probabilities": {
+          "Glioma": 0.0001,
+          "Meningioma": 0.0003,
+          "No Tumor": 0.9996,
+          "Pituitary Tumor": 0.0
+        },
+        "v2_entropy": 0.0038,
+        "v2_margin": 0.9993,
+        "v2_lesion_pixels": 0,
+        "domain_shift": {
+          "is_domain_shifted": true,
+          "mean_intensity": 54.19,
+          "std_intensity": 82.24,
+          "status": "DOMAIN_SHIFT_FLAGGED",
+          "reasons": [
+            "Contrast variance deviation (Std: 82.2)"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P028",
+        "ground_truth": "notumor",
+        "ground_truth_display": "No Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.7501,
+        "v1_probabilities": {
+          "Glioma": 0.0871,
+          "Meningioma": 0.1578,
+          "No Tumor": 0.7501,
+          "Pituitary Tumor": 0.005
+        },
+        "v1_entropy": 0.7463,
+        "v1_margin": 0.5923,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9985,
+        "v2_probabilities": {
+          "Glioma": 0.0,
+          "Meningioma": 0.0014,
+          "No Tumor": 0.9985,
+          "Pituitary Tumor": 0.0
+        },
+        "v2_entropy": 0.0115,
+        "v2_margin": 0.9971,
+        "v2_lesion_pixels": 1,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 50.56,
+          "std_intensity": 59.75,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P029",
+        "ground_truth": "notumor",
+        "ground_truth_display": "No Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.996,
+        "v1_probabilities": {
+          "Glioma": 0.002,
+          "Meningioma": 0.0016,
+          "No Tumor": 0.996,
+          "Pituitary Tumor": 0.0005
+        },
+        "v1_entropy": 0.0302,
+        "v1_margin": 0.994,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9997,
+        "v2_probabilities": {
+          "Glioma": 0.0001,
+          "Meningioma": 0.0001,
+          "No Tumor": 0.9997,
+          "Pituitary Tumor": 0.0
+        },
+        "v2_entropy": 0.0028,
+        "v2_margin": 0.9996,
+        "v2_lesion_pixels": 0,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 32.54,
+          "std_intensity": 52.3,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P030",
+        "ground_truth": "notumor",
+        "ground_truth_display": "No Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.9837,
+        "v1_probabilities": {
+          "Glioma": 0.0004,
+          "Meningioma": 0.0071,
+          "No Tumor": 0.9837,
+          "Pituitary Tumor": 0.0088
+        },
+        "v1_entropy": 0.0962,
+        "v1_margin": 0.9749,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9994,
+        "v2_probabilities": {
+          "Glioma": 0.0,
+          "Meningioma": 0.0006,
+          "No Tumor": 0.9994,
+          "Pituitary Tumor": 0.0
+        },
+        "v2_entropy": 0.0054,
+        "v2_margin": 0.9988,
+        "v2_lesion_pixels": 24,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 58.53,
+          "std_intensity": 61.84,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P031",
+        "ground_truth": "pituitary",
+        "ground_truth_display": "Pituitary Tumor",
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.9768,
+        "v1_probabilities": {
+          "Glioma": 0.0158,
+          "Meningioma": 0.0048,
+          "No Tumor": 0.0025,
+          "Pituitary Tumor": 0.9768
+        },
+        "v1_entropy": 0.1292,
+        "v1_margin": 0.961,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9995,
+        "v2_probabilities": {
+          "Glioma": 0.0,
+          "Meningioma": 0.0001,
+          "No Tumor": 0.0004,
+          "Pituitary Tumor": 0.9995
+        },
+        "v2_entropy": 0.0048,
+        "v2_margin": 0.9991,
+        "v2_lesion_pixels": 34530,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 55.14,
+          "std_intensity": 38.23,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Pituitary Adenoma / PitNET Diagnosis, Sellar Anatomy & Multimodal Management",
+        "artifact_image": "/mnt/d/PROJECTS/BRAINTUMORCLASSIFICATION2026/brain_tumor_ai_v2/evaluation/external_cases/TCIA-UCSF-P031_v1_v2_comparison.png"
+      },
+      {
+        "case_id": "TCIA-UCSF-P032",
+        "ground_truth": "pituitary",
+        "ground_truth_display": "Pituitary Tumor",
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.9872,
+        "v1_probabilities": {
+          "Glioma": 0.0001,
+          "Meningioma": 0.0112,
+          "No Tumor": 0.0015,
+          "Pituitary Tumor": 0.9872
+        },
+        "v1_entropy": 0.0739,
+        "v1_margin": 0.976,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9994,
+        "v2_probabilities": {
+          "Glioma": 0.0,
+          "Meningioma": 0.0005,
+          "No Tumor": 0.0001,
+          "Pituitary Tumor": 0.9994
+        },
+        "v2_entropy": 0.0057,
+        "v2_margin": 0.9988,
+        "v2_lesion_pixels": 24840,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 44.6,
+          "std_intensity": 46.59,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Pituitary Adenoma / PitNET Diagnosis, Sellar Anatomy & Multimodal Management",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P033",
+        "ground_truth": "pituitary",
+        "ground_truth_display": "Pituitary Tumor",
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.8429,
+        "v1_probabilities": {
+          "Glioma": 0.0003,
+          "Meningioma": 0.0513,
+          "No Tumor": 0.1054,
+          "Pituitary Tumor": 0.8429
+        },
+        "v1_entropy": 0.5358,
+        "v1_margin": 0.7375,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9949,
+        "v2_probabilities": {
+          "Glioma": 0.0,
+          "Meningioma": 0.004,
+          "No Tumor": 0.001,
+          "Pituitary Tumor": 0.9949
+        },
+        "v2_entropy": 0.0347,
+        "v2_margin": 0.9909,
+        "v2_lesion_pixels": 25805,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 45.28,
+          "std_intensity": 40.13,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Pituitary Adenoma / PitNET Diagnosis, Sellar Anatomy & Multimodal Management",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P034",
+        "ground_truth": "pituitary",
+        "ground_truth_display": "Pituitary Tumor",
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.979,
+        "v1_probabilities": {
+          "Glioma": 0.0,
+          "Meningioma": 0.0132,
+          "No Tumor": 0.0078,
+          "Pituitary Tumor": 0.979
+        },
+        "v1_entropy": 0.1158,
+        "v1_margin": 0.9658,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.4181,
+        "v2_probabilities": {
+          "Glioma": 0.0003,
+          "Meningioma": 0.4181,
+          "No Tumor": 0.1679,
+          "Pituitary Tumor": 0.4137
+        },
+        "v2_entropy": 1.0316,
+        "v2_margin": 0.0044,
+        "v2_lesion_pixels": 27828,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 51.67,
+          "std_intensity": 44.97,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Meningioma DNA Methylation Classes & Radiomic Grade Prediction",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P035",
+        "ground_truth": "pituitary",
+        "ground_truth_display": "Pituitary Tumor",
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.9852,
+        "v1_probabilities": {
+          "Glioma": 0.0001,
+          "Meningioma": 0.0142,
+          "No Tumor": 0.0005,
+          "Pituitary Tumor": 0.9852
+        },
+        "v1_entropy": 0.0796,
+        "v1_margin": 0.9711,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9945,
+        "v2_probabilities": {
+          "Glioma": 0.0,
+          "Meningioma": 0.0036,
+          "No Tumor": 0.0018,
+          "Pituitary Tumor": 0.9945
+        },
+        "v2_entropy": 0.0376,
+        "v2_margin": 0.9909,
+        "v2_lesion_pixels": 32046,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 49.1,
+          "std_intensity": 39.83,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Pituitary Adenoma / PitNET Diagnosis, Sellar Anatomy & Multimodal Management",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P036",
+        "ground_truth": "pituitary",
+        "ground_truth_display": "Pituitary Tumor",
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.9625,
+        "v1_probabilities": {
+          "Glioma": 0.0048,
+          "Meningioma": 0.0108,
+          "No Tumor": 0.022,
+          "Pituitary Tumor": 0.9625
+        },
+        "v1_entropy": 0.1951,
+        "v1_margin": 0.9404,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9987,
+        "v2_probabilities": {
+          "Glioma": 0.0,
+          "Meningioma": 0.0007,
+          "No Tumor": 0.0005,
+          "Pituitary Tumor": 0.9987
+        },
+        "v2_entropy": 0.011,
+        "v2_margin": 0.998,
+        "v2_lesion_pixels": 30093,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 48.85,
+          "std_intensity": 39.45,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Pituitary Adenoma / PitNET Diagnosis, Sellar Anatomy & Multimodal Management",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P037",
+        "ground_truth": "pituitary",
+        "ground_truth_display": "Pituitary Tumor",
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.7977,
+        "v1_probabilities": {
+          "Glioma": 0.0657,
+          "Meningioma": 0.105,
+          "No Tumor": 0.0316,
+          "Pituitary Tumor": 0.7977
+        },
+        "v1_entropy": 0.705,
+        "v1_margin": 0.6927,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9998,
+        "v2_probabilities": {
+          "Glioma": 0.0,
+          "Meningioma": 0.0001,
+          "No Tumor": 0.0001,
+          "Pituitary Tumor": 0.9998
+        },
+        "v2_entropy": 0.0024,
+        "v2_margin": 0.9996,
+        "v2_lesion_pixels": 32476,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 53.79,
+          "std_intensity": 41.41,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Pituitary Adenoma / PitNET Diagnosis, Sellar Anatomy & Multimodal Management",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P038",
+        "ground_truth": "pituitary",
+        "ground_truth_display": "Pituitary Tumor",
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.9358,
+        "v1_probabilities": {
+          "Glioma": 0.0114,
+          "Meningioma": 0.0499,
+          "No Tumor": 0.0029,
+          "Pituitary Tumor": 0.9358
+        },
+        "v1_entropy": 0.2796,
+        "v1_margin": 0.8858,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9605,
+        "v2_probabilities": {
+          "Glioma": 0.0004,
+          "Meningioma": 0.039,
+          "No Tumor": 0.0001,
+          "Pituitary Tumor": 0.9605
+        },
+        "v2_entropy": 0.1692,
+        "v2_margin": 0.9215,
+        "v2_lesion_pixels": 24807,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 42.53,
+          "std_intensity": 46.87,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Pituitary Adenoma / PitNET Diagnosis, Sellar Anatomy & Multimodal Management",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P039",
+        "ground_truth": "pituitary",
+        "ground_truth_display": "Pituitary Tumor",
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.926,
+        "v1_probabilities": {
+          "Glioma": 0.0004,
+          "Meningioma": 0.07,
+          "No Tumor": 0.0036,
+          "Pituitary Tumor": 0.926
+        },
+        "v1_entropy": 0.281,
+        "v1_margin": 0.856,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9942,
+        "v2_probabilities": {
+          "Glioma": 0.0001,
+          "Meningioma": 0.0054,
+          "No Tumor": 0.0003,
+          "Pituitary Tumor": 0.9942
+        },
+        "v2_entropy": 0.0371,
+        "v2_margin": 0.9888,
+        "v2_lesion_pixels": 27613,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 43.28,
+          "std_intensity": 41.43,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Pituitary Adenoma / PitNET Diagnosis, Sellar Anatomy & Multimodal Management",
+        "artifact_image": null
+      },
+      {
+        "case_id": "TCIA-UCSF-P040",
+        "ground_truth": "pituitary",
+        "ground_truth_display": "Pituitary Tumor",
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.7554,
+        "v1_probabilities": {
+          "Glioma": 0.1679,
+          "Meningioma": 0.0647,
+          "No Tumor": 0.012,
+          "Pituitary Tumor": 0.7554
+        },
+        "v1_entropy": 0.7416,
+        "v1_margin": 0.5876,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9876,
+        "v2_probabilities": {
+          "Glioma": 0.0025,
+          "Meningioma": 0.0097,
+          "No Tumor": 0.0002,
+          "Pituitary Tumor": 0.9876
+        },
+        "v2_entropy": 0.0737,
+        "v2_margin": 0.9779,
+        "v2_lesion_pixels": 19953,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 34.54,
+          "std_intensity": 40.75,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Pituitary Adenoma / PitNET Diagnosis, Sellar Anatomy & Multimodal Management",
+        "artifact_image": null
+      }
+    ]
+  },
+  "dataset_b": {
+    "v1_metrics": {
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "macro_precision": 0.5204,
+      "macro_recall": 0.5,
+      "macro_f1": 0.4471,
+      "per_class": {
+        "glioma": {
+          "precision": 0.5555555555555556,
+          "recall": 0.5,
+          "f1_score": 0.5263157894736842
+        },
+        "meningioma": {
+          "precision": 0.5,
+          "recall": 0.1,
+          "f1_score": 0.16666666666666666
+        },
+        "notumor": {
+          "precision": 0.45454545454545453,
+          "recall": 1.0,
+          "f1_score": 0.625
+        },
+        "pituitary": {
+          "precision": 0.5714285714285714,
+          "recall": 0.4,
+          "f1_score": 0.47058823529411764
+        }
+      },
+      "tumor_sensitivity": 0.6,
+      "tumor_false_negatives": 12,
+      "total_tumor_cases": 30,
+      "mean_confidence": 0.7849,
+      "mean_entropy": 0.5576,
+      "uncertainty_flag_rate": 0.625,
+      "domain_shift_flag_rate": 0.125,
+      "confusion_matrix": [
+        [
+          5,
+          0,
+          4,
+          1
+        ],
+        [
+          3,
+          1,
+          4,
+          2
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          1,
+          1,
+          4,
+          4
+        ]
+      ]
+    },
+    "v2_metrics": {
+      "accuracy": 0.725,
+      "balanced_accuracy": 0.725,
+      "macro_precision": 0.7208,
+      "macro_recall": 0.725,
+      "macro_f1": 0.7168,
+      "per_class": {
+        "glioma": {
+          "precision": 0.625,
+          "recall": 0.5,
+          "f1_score": 0.5555555555555556
+        },
+        "meningioma": {
+          "precision": 0.6,
+          "recall": 0.6,
+          "f1_score": 0.6
+        },
+        "notumor": {
+          "precision": 0.7692307692307693,
+          "recall": 1.0,
+          "f1_score": 0.8695652173913043
+        },
+        "pituitary": {
+          "precision": 0.8888888888888888,
+          "recall": 0.8,
+          "f1_score": 0.8421052631578947
+        }
+      },
+      "tumor_sensitivity": 0.9,
+      "tumor_false_negatives": 3,
+      "total_tumor_cases": 30,
+      "mean_confidence": 0.8868,
+      "mean_entropy": 0.2685,
+      "uncertainty_flag_rate": 0.25,
+      "domain_shift_flag_rate": 0.125,
+      "confusion_matrix": [
+        [
+          5,
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          6,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          8
+        ]
+      ]
+    },
+    "cases": [
+      {
+        "case_id": "HMS-OASIS-P001",
+        "ground_truth": "glioma",
+        "ground_truth_display": "Glioma",
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.6193,
+        "v1_probabilities": {
+          "Glioma": 0.6193,
+          "Meningioma": 0.1005,
+          "No Tumor": 0.0203,
+          "Pituitary Tumor": 0.2599
+        },
+        "v1_entropy": 0.9569,
+        "v1_margin": 0.3594,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.429,
+        "v2_probabilities": {
+          "Glioma": 0.0284,
+          "Meningioma": 0.1884,
+          "No Tumor": 0.3541,
+          "Pituitary Tumor": 0.429
+        },
+        "v2_entropy": 1.1463,
+        "v2_margin": 0.0749,
+        "v2_lesion_pixels": 11771,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 38.12,
+          "std_intensity": 54.81,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Pituitary Adenoma / PitNET Diagnosis, Sellar Anatomy & Multimodal Management",
+        "artifact_image": "/mnt/d/PROJECTS/BRAINTUMORCLASSIFICATION2026/brain_tumor_ai_v2/evaluation/external_cases/HMS-OASIS-P001_v1_v2_comparison.png"
+      },
+      {
+        "case_id": "HMS-OASIS-P002",
+        "ground_truth": "glioma",
+        "ground_truth_display": "Glioma",
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.4176,
+        "v1_probabilities": {
+          "Glioma": 0.1774,
+          "Meningioma": 0.2079,
+          "No Tumor": 0.1972,
+          "Pituitary Tumor": 0.4176
+        },
+        "v1_entropy": 1.3181,
+        "v1_margin": 0.2097,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.8937,
+        "v2_probabilities": {
+          "Glioma": 0.0495,
+          "Meningioma": 0.8937,
+          "No Tumor": 0.0338,
+          "Pituitary Tumor": 0.0229
+        },
+        "v2_entropy": 0.4504,
+        "v2_margin": 0.8442,
+        "v2_lesion_pixels": 26058,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 53.36,
+          "std_intensity": 49.23,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Meningioma DNA Methylation Classes & Radiomic Grade Prediction",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P003",
+        "ground_truth": "glioma",
+        "ground_truth_display": "Glioma",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.832,
+        "v1_probabilities": {
+          "Glioma": 0.0184,
+          "Meningioma": 0.1445,
+          "No Tumor": 0.832,
+          "Pituitary Tumor": 0.0051
+        },
+        "v1_entropy": 0.5329,
+        "v1_margin": 0.6875,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.765,
+        "v2_probabilities": {
+          "Glioma": 0.2309,
+          "Meningioma": 0.765,
+          "No Tumor": 0.0007,
+          "Pituitary Tumor": 0.0034
+        },
+        "v2_entropy": 0.5677,
+        "v2_margin": 0.5342,
+        "v2_lesion_pixels": 21742,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 51.51,
+          "std_intensity": 34.14,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Meningioma DNA Methylation Classes & Radiomic Grade Prediction",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P004",
+        "ground_truth": "glioma",
+        "ground_truth_display": "Glioma",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.7528,
+        "v1_probabilities": {
+          "Glioma": 0.0091,
+          "Meningioma": 0.2324,
+          "No Tumor": 0.7528,
+          "Pituitary Tumor": 0.0057
+        },
+        "v1_entropy": 0.6251,
+        "v1_margin": 0.5204,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.5412,
+        "v2_probabilities": {
+          "Glioma": 0.4553,
+          "Meningioma": 0.5412,
+          "No Tumor": 0.0018,
+          "Pituitary Tumor": 0.0018
+        },
+        "v2_entropy": 0.7128,
+        "v2_margin": 0.086,
+        "v2_lesion_pixels": 24233,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 64.64,
+          "std_intensity": 36.07,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Meningioma DNA Methylation Classes & Radiomic Grade Prediction",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P005",
+        "ground_truth": "glioma",
+        "ground_truth_display": "Glioma",
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.5363,
+        "v1_probabilities": {
+          "Glioma": 0.5363,
+          "Meningioma": 0.0142,
+          "No Tumor": 0.0446,
+          "Pituitary Tumor": 0.4049
+        },
+        "v1_entropy": 0.8995,
+        "v1_margin": 0.1314,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9841,
+        "v2_probabilities": {
+          "Glioma": 0.0112,
+          "Meningioma": 0.0042,
+          "No Tumor": 0.9841,
+          "Pituitary Tumor": 0.0005
+        },
+        "v2_entropy": 0.093,
+        "v2_margin": 0.9728,
+        "v2_lesion_pixels": 5062,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 39.38,
+          "std_intensity": 51.54,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P006",
+        "ground_truth": "glioma",
+        "ground_truth_display": "Glioma",
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.9344,
+        "v1_probabilities": {
+          "Glioma": 0.9344,
+          "Meningioma": 0.018,
+          "No Tumor": 0.043,
+          "Pituitary Tumor": 0.0046
+        },
+        "v1_entropy": 0.2958,
+        "v1_margin": 0.8914,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9917,
+        "v2_probabilities": {
+          "Glioma": 0.9917,
+          "Meningioma": 0.0007,
+          "No Tumor": 0.0075,
+          "Pituitary Tumor": 0.0001
+        },
+        "v2_entropy": 0.0512,
+        "v2_margin": 0.9842,
+        "v2_lesion_pixels": 16243,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 34.82,
+          "std_intensity": 45.96,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Advanced Physiologic Imaging: Perfusion DSC-PWI, Diffusion ADC & Spectroscopy",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P007",
+        "ground_truth": "glioma",
+        "ground_truth_display": "Glioma",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.7758,
+        "v1_probabilities": {
+          "Glioma": 0.0922,
+          "Meningioma": 0.0579,
+          "No Tumor": 0.7758,
+          "Pituitary Tumor": 0.0741
+        },
+        "v1_entropy": 0.7744,
+        "v1_margin": 0.6836,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9814,
+        "v2_probabilities": {
+          "Glioma": 0.9814,
+          "Meningioma": 0.0104,
+          "No Tumor": 0.0007,
+          "Pituitary Tumor": 0.0075
+        },
+        "v2_entropy": 0.1077,
+        "v2_margin": 0.9709,
+        "v2_lesion_pixels": 24366,
+        "domain_shift": {
+          "is_domain_shifted": true,
+          "mean_intensity": 48.44,
+          "std_intensity": 24.93,
+          "status": "DOMAIN_SHIFT_FLAGGED",
+          "reasons": [
+            "Contrast variance deviation (Std: 24.9)"
+          ]
+        },
+        "rag_top_concept": "Advanced Physiologic Imaging: Perfusion DSC-PWI, Diffusion ADC & Spectroscopy",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P008",
+        "ground_truth": "glioma",
+        "ground_truth_display": "Glioma",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.8766,
+        "v1_probabilities": {
+          "Glioma": 0.0442,
+          "Meningioma": 0.0742,
+          "No Tumor": 0.8766,
+          "Pituitary Tumor": 0.005
+        },
+        "v1_entropy": 0.4726,
+        "v1_margin": 0.8024,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9988,
+        "v2_probabilities": {
+          "Glioma": 0.9988,
+          "Meningioma": 0.001,
+          "No Tumor": 0.0,
+          "Pituitary Tumor": 0.0001
+        },
+        "v2_entropy": 0.0096,
+        "v2_margin": 0.9978,
+        "v2_lesion_pixels": 25510,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 64.09,
+          "std_intensity": 35.3,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Advanced Physiologic Imaging: Perfusion DSC-PWI, Diffusion ADC & Spectroscopy",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P009",
+        "ground_truth": "glioma",
+        "ground_truth_display": "Glioma",
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.9308,
+        "v1_probabilities": {
+          "Glioma": 0.9308,
+          "Meningioma": 0.0274,
+          "No Tumor": 0.0008,
+          "Pituitary Tumor": 0.041
+        },
+        "v1_entropy": 0.3018,
+        "v1_margin": 0.8899,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9796,
+        "v2_probabilities": {
+          "Glioma": 0.9796,
+          "Meningioma": 0.0084,
+          "No Tumor": 0.0049,
+          "Pituitary Tumor": 0.0071
+        },
+        "v2_entropy": 0.1213,
+        "v2_margin": 0.9712,
+        "v2_lesion_pixels": 18003,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 45.69,
+          "std_intensity": 52.26,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Advanced Physiologic Imaging: Perfusion DSC-PWI, Diffusion ADC & Spectroscopy",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P010",
+        "ground_truth": "glioma",
+        "ground_truth_display": "Glioma",
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.958,
+        "v1_probabilities": {
+          "Glioma": 0.958,
+          "Meningioma": 0.0128,
+          "No Tumor": 0.0073,
+          "Pituitary Tumor": 0.0219
+        },
+        "v1_entropy": 0.2164,
+        "v1_margin": 0.9362,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9995,
+        "v2_probabilities": {
+          "Glioma": 0.9995,
+          "Meningioma": 0.0002,
+          "No Tumor": 0.0,
+          "Pituitary Tumor": 0.0002
+        },
+        "v2_entropy": 0.0047,
+        "v2_margin": 0.9993,
+        "v2_lesion_pixels": 25114,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 36.17,
+          "std_intensity": 45.4,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Advanced Physiologic Imaging: Perfusion DSC-PWI, Diffusion ADC & Spectroscopy",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P011",
+        "ground_truth": "meningioma",
+        "ground_truth_display": "Meningioma",
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.801,
+        "v1_probabilities": {
+          "Glioma": 0.801,
+          "Meningioma": 0.0657,
+          "No Tumor": 0.0305,
+          "Pituitary Tumor": 0.1028
+        },
+        "v1_entropy": 0.6968,
+        "v1_margin": 0.6982,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.6718,
+        "v2_probabilities": {
+          "Glioma": 0.6718,
+          "Meningioma": 0.1852,
+          "No Tumor": 0.0708,
+          "Pituitary Tumor": 0.0722
+        },
+        "v2_entropy": 0.9568,
+        "v2_margin": 0.4866,
+        "v2_lesion_pixels": 10193,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 36.96,
+          "std_intensity": 54.38,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Advanced Physiologic Imaging: Perfusion DSC-PWI, Diffusion ADC & Spectroscopy",
+        "artifact_image": "/mnt/d/PROJECTS/BRAINTUMORCLASSIFICATION2026/brain_tumor_ai_v2/evaluation/external_cases/HMS-OASIS-P011_v1_v2_comparison.png"
+      },
+      {
+        "case_id": "HMS-OASIS-P012",
+        "ground_truth": "meningioma",
+        "ground_truth_display": "Meningioma",
+        "v1_prediction": "meningioma",
+        "v1_confidence": 0.3223,
+        "v1_probabilities": {
+          "Glioma": 0.2841,
+          "Meningioma": 0.3223,
+          "No Tumor": 0.2628,
+          "Pituitary Tumor": 0.1309
+        },
+        "v1_entropy": 1.3398,
+        "v1_margin": 0.0382,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.9782,
+        "v2_probabilities": {
+          "Glioma": 0.0151,
+          "Meningioma": 0.9782,
+          "No Tumor": 0.001,
+          "Pituitary Tumor": 0.0056
+        },
+        "v2_entropy": 0.121,
+        "v2_margin": 0.9632,
+        "v2_lesion_pixels": 22987,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 36.25,
+          "std_intensity": 40.44,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Meningioma DNA Methylation Classes & Radiomic Grade Prediction",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P013",
+        "ground_truth": "meningioma",
+        "ground_truth_display": "Meningioma",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.7685,
+        "v1_probabilities": {
+          "Glioma": 0.0341,
+          "Meningioma": 0.1844,
+          "No Tumor": 0.7685,
+          "Pituitary Tumor": 0.013
+        },
+        "v1_entropy": 0.6857,
+        "v1_margin": 0.5842,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.8802,
+        "v2_probabilities": {
+          "Glioma": 0.1115,
+          "Meningioma": 0.8802,
+          "No Tumor": 0.0009,
+          "Pituitary Tumor": 0.0074
+        },
+        "v2_entropy": 0.3994,
+        "v2_margin": 0.7687,
+        "v2_lesion_pixels": 28945,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 49.93,
+          "std_intensity": 28.14,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Meningioma DNA Methylation Classes & Radiomic Grade Prediction",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P014",
+        "ground_truth": "meningioma",
+        "ground_truth_display": "Meningioma",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.8673,
+        "v1_probabilities": {
+          "Glioma": 0.0042,
+          "Meningioma": 0.1094,
+          "No Tumor": 0.8673,
+          "Pituitary Tumor": 0.019
+        },
+        "v1_entropy": 0.4638,
+        "v1_margin": 0.7579,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.9922,
+        "v2_probabilities": {
+          "Glioma": 0.0019,
+          "Meningioma": 0.9922,
+          "No Tumor": 0.0008,
+          "Pituitary Tumor": 0.0051
+        },
+        "v2_entropy": 0.052,
+        "v2_margin": 0.9872,
+        "v2_lesion_pixels": 27589,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 69.56,
+          "std_intensity": 36.31,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Meningioma DNA Methylation Classes & Radiomic Grade Prediction",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P015",
+        "ground_truth": "meningioma",
+        "ground_truth_display": "Meningioma",
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.824,
+        "v1_probabilities": {
+          "Glioma": 0.824,
+          "Meningioma": 0.0333,
+          "No Tumor": 0.0654,
+          "Pituitary Tumor": 0.0774
+        },
+        "v1_entropy": 0.6492,
+        "v1_margin": 0.7466,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.9819,
+        "v2_probabilities": {
+          "Glioma": 0.9819,
+          "Meningioma": 0.0082,
+          "No Tumor": 0.0095,
+          "Pituitary Tumor": 0.0005
+        },
+        "v2_entropy": 0.105,
+        "v2_margin": 0.9724,
+        "v2_lesion_pixels": 8467,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 35.76,
+          "std_intensity": 49.61,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Advanced Physiologic Imaging: Perfusion DSC-PWI, Diffusion ADC & Spectroscopy",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P016",
+        "ground_truth": "meningioma",
+        "ground_truth_display": "Meningioma",
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.9387,
+        "v1_probabilities": {
+          "Glioma": 0.9387,
+          "Meningioma": 0.0453,
+          "No Tumor": 0.0109,
+          "Pituitary Tumor": 0.0052
+        },
+        "v1_entropy": 0.276,
+        "v1_margin": 0.8934,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.9961,
+        "v2_probabilities": {
+          "Glioma": 0.0025,
+          "Meningioma": 0.9961,
+          "No Tumor": 0.001,
+          "Pituitary Tumor": 0.0004
+        },
+        "v2_entropy": 0.0286,
+        "v2_margin": 0.9937,
+        "v2_lesion_pixels": 16183,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 39.49,
+          "std_intensity": 61.34,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Meningioma DNA Methylation Classes & Radiomic Grade Prediction",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P017",
+        "ground_truth": "meningioma",
+        "ground_truth_display": "Meningioma",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.7516,
+        "v1_probabilities": {
+          "Glioma": 0.0646,
+          "Meningioma": 0.0475,
+          "No Tumor": 0.7516,
+          "Pituitary Tumor": 0.1363
+        },
+        "v1_entropy": 0.808,
+        "v1_margin": 0.6153,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.985,
+        "v2_probabilities": {
+          "Glioma": 0.0058,
+          "Meningioma": 0.985,
+          "No Tumor": 0.0005,
+          "Pituitary Tumor": 0.0087
+        },
+        "v2_entropy": 0.0901,
+        "v2_margin": 0.9762,
+        "v2_lesion_pixels": 26456,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 55.45,
+          "std_intensity": 36.6,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Meningioma DNA Methylation Classes & Radiomic Grade Prediction",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P018",
+        "ground_truth": "meningioma",
+        "ground_truth_display": "Meningioma",
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.6578,
+        "v1_probabilities": {
+          "Glioma": 0.0118,
+          "Meningioma": 0.3072,
+          "No Tumor": 0.0232,
+          "Pituitary Tumor": 0.6578
+        },
+        "v1_entropy": 0.7778,
+        "v1_margin": 0.3506,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.9829,
+        "v2_probabilities": {
+          "Glioma": 0.0064,
+          "Meningioma": 0.9829,
+          "No Tumor": 0.0002,
+          "Pituitary Tumor": 0.0105
+        },
+        "v2_entropy": 0.099,
+        "v2_margin": 0.9724,
+        "v2_lesion_pixels": 27569,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 74.52,
+          "std_intensity": 44.5,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Meningioma DNA Methylation Classes & Radiomic Grade Prediction",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P019",
+        "ground_truth": "meningioma",
+        "ground_truth_display": "Meningioma",
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.9692,
+        "v1_probabilities": {
+          "Glioma": 0.0016,
+          "Meningioma": 0.028,
+          "No Tumor": 0.0012,
+          "Pituitary Tumor": 0.9692
+        },
+        "v1_entropy": 0.1488,
+        "v1_margin": 0.9411,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.496,
+        "v2_probabilities": {
+          "Glioma": 0.0053,
+          "Meningioma": 0.4953,
+          "No Tumor": 0.496,
+          "Pituitary Tumor": 0.0033
+        },
+        "v2_entropy": 0.7424,
+        "v2_margin": 0.0007,
+        "v2_lesion_pixels": 6511,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 50.44,
+          "std_intensity": 54.69,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P020",
+        "ground_truth": "meningioma",
+        "ground_truth_display": "Meningioma",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.8936,
+        "v1_probabilities": {
+          "Glioma": 0.0657,
+          "Meningioma": 0.0396,
+          "No Tumor": 0.8936,
+          "Pituitary Tumor": 0.0011
+        },
+        "v1_entropy": 0.4145,
+        "v1_margin": 0.8279,
+        "v2_prediction": "glioma",
+        "v2_confidence": 0.8978,
+        "v2_probabilities": {
+          "Glioma": 0.8978,
+          "Meningioma": 0.0879,
+          "No Tumor": 0.0138,
+          "Pituitary Tumor": 0.0004
+        },
+        "v2_entropy": 0.3732,
+        "v2_margin": 0.8099,
+        "v2_lesion_pixels": 11237,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 31.89,
+          "std_intensity": 51.28,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Advanced Physiologic Imaging: Perfusion DSC-PWI, Diffusion ADC & Spectroscopy",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P021",
+        "ground_truth": "notumor",
+        "ground_truth_display": "No Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.9946,
+        "v1_probabilities": {
+          "Glioma": 0.0043,
+          "Meningioma": 0.0009,
+          "No Tumor": 0.9946,
+          "Pituitary Tumor": 0.0001
+        },
+        "v1_entropy": 0.0365,
+        "v1_margin": 0.9903,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9829,
+        "v2_probabilities": {
+          "Glioma": 0.0164,
+          "Meningioma": 0.0007,
+          "No Tumor": 0.9829,
+          "Pituitary Tumor": 0.0
+        },
+        "v2_entropy": 0.0896,
+        "v2_margin": 0.9665,
+        "v2_lesion_pixels": 16,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 43.61,
+          "std_intensity": 69.98,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": "/mnt/d/PROJECTS/BRAINTUMORCLASSIFICATION2026/brain_tumor_ai_v2/evaluation/external_cases/HMS-OASIS-P021_v1_v2_comparison.png"
+      },
+      {
+        "case_id": "HMS-OASIS-P022",
+        "ground_truth": "notumor",
+        "ground_truth_display": "No Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.9997,
+        "v1_probabilities": {
+          "Glioma": 0.0001,
+          "Meningioma": 0.0002,
+          "No Tumor": 0.9997,
+          "Pituitary Tumor": 0.0
+        },
+        "v1_entropy": 0.0031,
+        "v1_margin": 0.9994,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9995,
+        "v2_probabilities": {
+          "Glioma": 0.0,
+          "Meningioma": 0.0005,
+          "No Tumor": 0.9995,
+          "Pituitary Tumor": 0.0
+        },
+        "v2_entropy": 0.0045,
+        "v2_margin": 0.999,
+        "v2_lesion_pixels": 0,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 59.32,
+          "std_intensity": 58.91,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P023",
+        "ground_truth": "notumor",
+        "ground_truth_display": "No Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.991,
+        "v1_probabilities": {
+          "Glioma": 0.0009,
+          "Meningioma": 0.0081,
+          "No Tumor": 0.991,
+          "Pituitary Tumor": 0.0
+        },
+        "v1_entropy": 0.0547,
+        "v1_margin": 0.9828,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9999,
+        "v2_probabilities": {
+          "Glioma": 0.0,
+          "Meningioma": 0.0001,
+          "No Tumor": 0.9999,
+          "Pituitary Tumor": 0.0
+        },
+        "v2_entropy": 0.001,
+        "v2_margin": 0.9998,
+        "v2_lesion_pixels": 0,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 65.18,
+          "std_intensity": 46.3,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P024",
+        "ground_truth": "notumor",
+        "ground_truth_display": "No Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.9999,
+        "v1_probabilities": {
+          "Glioma": 0.0001,
+          "Meningioma": 0.0001,
+          "No Tumor": 0.9999,
+          "Pituitary Tumor": 0.0
+        },
+        "v1_entropy": 0.0015,
+        "v1_margin": 0.9998,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9998,
+        "v2_probabilities": {
+          "Glioma": 0.0001,
+          "Meningioma": 0.0002,
+          "No Tumor": 0.9998,
+          "Pituitary Tumor": 0.0
+        },
+        "v2_entropy": 0.0024,
+        "v2_margin": 0.9996,
+        "v2_lesion_pixels": 6,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 55.63,
+          "std_intensity": 40.64,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P025",
+        "ground_truth": "notumor",
+        "ground_truth_display": "No Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.6175,
+        "v1_probabilities": {
+          "Glioma": 0.218,
+          "Meningioma": 0.0025,
+          "No Tumor": 0.6175,
+          "Pituitary Tumor": 0.162
+        },
+        "v1_entropy": 0.9399,
+        "v1_margin": 0.3994,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9959,
+        "v2_probabilities": {
+          "Glioma": 0.0,
+          "Meningioma": 0.004,
+          "No Tumor": 0.9959,
+          "Pituitary Tumor": 0.0001
+        },
+        "v2_entropy": 0.0273,
+        "v2_margin": 0.9919,
+        "v2_lesion_pixels": 236,
+        "domain_shift": {
+          "is_domain_shifted": true,
+          "mean_intensity": 140.6,
+          "std_intensity": 67.05,
+          "status": "DOMAIN_SHIFT_FLAGGED",
+          "reasons": [
+            "Mean intensity anomaly (140.6)"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P026",
+        "ground_truth": "notumor",
+        "ground_truth_display": "No Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.9876,
+        "v1_probabilities": {
+          "Glioma": 0.0047,
+          "Meningioma": 0.0073,
+          "No Tumor": 0.9876,
+          "Pituitary Tumor": 0.0004
+        },
+        "v1_entropy": 0.0768,
+        "v1_margin": 0.9803,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9999,
+        "v2_probabilities": {
+          "Glioma": 0.0,
+          "Meningioma": 0.0001,
+          "No Tumor": 0.9999,
+          "Pituitary Tumor": 0.0
+        },
+        "v2_entropy": 0.0013,
+        "v2_margin": 0.9998,
+        "v2_lesion_pixels": 0,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 38.46,
+          "std_intensity": 52.34,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P027",
+        "ground_truth": "notumor",
+        "ground_truth_display": "No Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.9999,
+        "v1_probabilities": {
+          "Glioma": 0.0,
+          "Meningioma": 0.0,
+          "No Tumor": 0.9999,
+          "Pituitary Tumor": 0.0
+        },
+        "v1_entropy": 0.0006,
+        "v1_margin": 0.9999,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9995,
+        "v2_probabilities": {
+          "Glioma": 0.0001,
+          "Meningioma": 0.0004,
+          "No Tumor": 0.9995,
+          "Pituitary Tumor": 0.0
+        },
+        "v2_entropy": 0.005,
+        "v2_margin": 0.999,
+        "v2_lesion_pixels": 28,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 55.94,
+          "std_intensity": 53.91,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P028",
+        "ground_truth": "notumor",
+        "ground_truth_display": "No Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.8639,
+        "v1_probabilities": {
+          "Glioma": 0.0002,
+          "Meningioma": 0.1355,
+          "No Tumor": 0.8639,
+          "Pituitary Tumor": 0.0003
+        },
+        "v1_entropy": 0.4017,
+        "v1_margin": 0.7284,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9999,
+        "v2_probabilities": {
+          "Glioma": 0.0,
+          "Meningioma": 0.0001,
+          "No Tumor": 0.9999,
+          "Pituitary Tumor": 0.0
+        },
+        "v2_entropy": 0.0014,
+        "v2_margin": 0.9997,
+        "v2_lesion_pixels": 0,
+        "domain_shift": {
+          "is_domain_shifted": true,
+          "mean_intensity": 137.39,
+          "std_intensity": 71.06,
+          "status": "DOMAIN_SHIFT_FLAGGED",
+          "reasons": [
+            "Mean intensity anomaly (137.4)"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P029",
+        "ground_truth": "notumor",
+        "ground_truth_display": "No Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.99,
+        "v1_probabilities": {
+          "Glioma": 0.0004,
+          "Meningioma": 0.0063,
+          "No Tumor": 0.99,
+          "Pituitary Tumor": 0.0034
+        },
+        "v1_entropy": 0.0638,
+        "v1_margin": 0.9837,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9999,
+        "v2_probabilities": {
+          "Glioma": 0.0,
+          "Meningioma": 0.0001,
+          "No Tumor": 0.9999,
+          "Pituitary Tumor": 0.0
+        },
+        "v2_entropy": 0.0012,
+        "v2_margin": 0.9998,
+        "v2_lesion_pixels": 0,
+        "domain_shift": {
+          "is_domain_shifted": true,
+          "mean_intensity": 109.7,
+          "std_intensity": 80.4,
+          "status": "DOMAIN_SHIFT_FLAGGED",
+          "reasons": [
+            "Mean intensity anomaly (109.7)",
+            "Contrast variance deviation (Std: 80.4)"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P030",
+        "ground_truth": "notumor",
+        "ground_truth_display": "No Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.998,
+        "v1_probabilities": {
+          "Glioma": 0.0012,
+          "Meningioma": 0.0002,
+          "No Tumor": 0.998,
+          "Pituitary Tumor": 0.0005
+        },
+        "v1_entropy": 0.0162,
+        "v1_margin": 0.9968,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.9997,
+        "v2_probabilities": {
+          "Glioma": 0.0001,
+          "Meningioma": 0.0003,
+          "No Tumor": 0.9997,
+          "Pituitary Tumor": 0.0
+        },
+        "v2_entropy": 0.0031,
+        "v2_margin": 0.9994,
+        "v2_lesion_pixels": 26,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 45.39,
+          "std_intensity": 51.54,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P031",
+        "ground_truth": "pituitary",
+        "ground_truth_display": "Pituitary Tumor",
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.9877,
+        "v1_probabilities": {
+          "Glioma": 0.0038,
+          "Meningioma": 0.0012,
+          "No Tumor": 0.0073,
+          "Pituitary Tumor": 0.9877
+        },
+        "v1_entropy": 0.0774,
+        "v1_margin": 0.9804,
+        "v2_prediction": "notumor",
+        "v2_confidence": 0.4505,
+        "v2_probabilities": {
+          "Glioma": 0.0153,
+          "Meningioma": 0.2698,
+          "No Tumor": 0.4505,
+          "Pituitary Tumor": 0.2643
+        },
+        "v2_entropy": 1.1282,
+        "v2_margin": 0.1807,
+        "v2_lesion_pixels": 15627,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 63.58,
+          "std_intensity": 53.89,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Normal Brain Neuroanatomy, Signal Characteristics & MRI Baseline Reference",
+        "artifact_image": "/mnt/d/PROJECTS/BRAINTUMORCLASSIFICATION2026/brain_tumor_ai_v2/evaluation/external_cases/HMS-OASIS-P031_v1_v2_comparison.png"
+      },
+      {
+        "case_id": "HMS-OASIS-P032",
+        "ground_truth": "pituitary",
+        "ground_truth_display": "Pituitary Tumor",
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.594,
+        "v1_probabilities": {
+          "Glioma": 0.0514,
+          "Meningioma": 0.1386,
+          "No Tumor": 0.216,
+          "Pituitary Tumor": 0.594
+        },
+        "v1_entropy": 1.0669,
+        "v1_margin": 0.378,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9987,
+        "v2_probabilities": {
+          "Glioma": 0.0,
+          "Meningioma": 0.0007,
+          "No Tumor": 0.0006,
+          "Pituitary Tumor": 0.9987
+        },
+        "v2_entropy": 0.0113,
+        "v2_margin": 0.998,
+        "v2_lesion_pixels": 31163,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 71.43,
+          "std_intensity": 60.07,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Pituitary Adenoma / PitNET Diagnosis, Sellar Anatomy & Multimodal Management",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P033",
+        "ground_truth": "pituitary",
+        "ground_truth_display": "Pituitary Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.8049,
+        "v1_probabilities": {
+          "Glioma": 0.0017,
+          "Meningioma": 0.1529,
+          "No Tumor": 0.8049,
+          "Pituitary Tumor": 0.0405
+        },
+        "v1_entropy": 0.6026,
+        "v1_margin": 0.652,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9982,
+        "v2_probabilities": {
+          "Glioma": 0.0,
+          "Meningioma": 0.0016,
+          "No Tumor": 0.0002,
+          "Pituitary Tumor": 0.9982
+        },
+        "v2_entropy": 0.0141,
+        "v2_margin": 0.9965,
+        "v2_lesion_pixels": 30401,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 60.97,
+          "std_intensity": 30.88,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Pituitary Adenoma / PitNET Diagnosis, Sellar Anatomy & Multimodal Management",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P034",
+        "ground_truth": "pituitary",
+        "ground_truth_display": "Pituitary Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.6427,
+        "v1_probabilities": {
+          "Glioma": 0.0045,
+          "Meningioma": 0.0722,
+          "No Tumor": 0.6427,
+          "Pituitary Tumor": 0.2807
+        },
+        "v1_entropy": 0.8545,
+        "v1_margin": 0.3621,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9849,
+        "v2_probabilities": {
+          "Glioma": 0.0001,
+          "Meningioma": 0.0142,
+          "No Tumor": 0.0008,
+          "Pituitary Tumor": 0.9849
+        },
+        "v2_entropy": 0.082,
+        "v2_margin": 0.9707,
+        "v2_lesion_pixels": 29377,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 72.55,
+          "std_intensity": 37.42,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Pituitary Adenoma / PitNET Diagnosis, Sellar Anatomy & Multimodal Management",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P035",
+        "ground_truth": "pituitary",
+        "ground_truth_display": "Pituitary Tumor",
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.9352,
+        "v1_probabilities": {
+          "Glioma": 0.0481,
+          "Meningioma": 0.0154,
+          "No Tumor": 0.0013,
+          "Pituitary Tumor": 0.9352
+        },
+        "v1_entropy": 0.2816,
+        "v1_margin": 0.887,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.6899,
+        "v2_probabilities": {
+          "Glioma": 0.0087,
+          "Meningioma": 0.2657,
+          "No Tumor": 0.0357,
+          "Pituitary Tumor": 0.6899
+        },
+        "v2_entropy": 0.7685,
+        "v2_margin": 0.4243,
+        "v2_lesion_pixels": 14610,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 61.37,
+          "std_intensity": 52.48,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Pituitary Adenoma / PitNET Diagnosis, Sellar Anatomy & Multimodal Management",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P036",
+        "ground_truth": "pituitary",
+        "ground_truth_display": "Pituitary Tumor",
+        "v1_prediction": "pituitary",
+        "v1_confidence": 0.4981,
+        "v1_probabilities": {
+          "Glioma": 0.0857,
+          "Meningioma": 0.3615,
+          "No Tumor": 0.0547,
+          "Pituitary Tumor": 0.4981
+        },
+        "v1_entropy": 1.0846,
+        "v1_margin": 0.1366,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9949,
+        "v2_probabilities": {
+          "Glioma": 0.0,
+          "Meningioma": 0.0032,
+          "No Tumor": 0.0019,
+          "Pituitary Tumor": 0.9949
+        },
+        "v2_entropy": 0.0357,
+        "v2_margin": 0.9917,
+        "v2_lesion_pixels": 27213,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 42.03,
+          "std_intensity": 45.6,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Pituitary Adenoma / PitNET Diagnosis, Sellar Anatomy & Multimodal Management",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P037",
+        "ground_truth": "pituitary",
+        "ground_truth_display": "Pituitary Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.6862,
+        "v1_probabilities": {
+          "Glioma": 0.0034,
+          "Meningioma": 0.0899,
+          "No Tumor": 0.6862,
+          "Pituitary Tumor": 0.2205
+        },
+        "v1_entropy": 0.8275,
+        "v1_margin": 0.4656,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.9631,
+        "v2_probabilities": {
+          "Glioma": 0.001,
+          "Meningioma": 0.0338,
+          "No Tumor": 0.002,
+          "Pituitary Tumor": 0.9631
+        },
+        "v2_entropy": 0.1704,
+        "v2_margin": 0.9293,
+        "v2_lesion_pixels": 27422,
+        "domain_shift": {
+          "is_domain_shifted": true,
+          "mean_intensity": 50.51,
+          "std_intensity": 23.73,
+          "status": "DOMAIN_SHIFT_FLAGGED",
+          "reasons": [
+            "Contrast variance deviation (Std: 23.7)"
+          ]
+        },
+        "rag_top_concept": "Pituitary Adenoma / PitNET Diagnosis, Sellar Anatomy & Multimodal Management",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P038",
+        "ground_truth": "pituitary",
+        "ground_truth_display": "Pituitary Tumor",
+        "v1_prediction": "notumor",
+        "v1_confidence": 0.403,
+        "v1_probabilities": {
+          "Glioma": 0.0076,
+          "Meningioma": 0.2652,
+          "No Tumor": 0.403,
+          "Pituitary Tumor": 0.3241
+        },
+        "v1_entropy": 1.1206,
+        "v1_margin": 0.0789,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.998,
+        "v2_probabilities": {
+          "Glioma": 0.0001,
+          "Meningioma": 0.0014,
+          "No Tumor": 0.0005,
+          "Pituitary Tumor": 0.998
+        },
+        "v2_entropy": 0.0159,
+        "v2_margin": 0.9966,
+        "v2_lesion_pixels": 28087,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 71.59,
+          "std_intensity": 35.15,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Pituitary Adenoma / PitNET Diagnosis, Sellar Anatomy & Multimodal Management",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P039",
+        "ground_truth": "pituitary",
+        "ground_truth_display": "Pituitary Tumor",
+        "v1_prediction": "glioma",
+        "v1_confidence": 0.4978,
+        "v1_probabilities": {
+          "Glioma": 0.4978,
+          "Meningioma": 0.1213,
+          "No Tumor": 0.028,
+          "Pituitary Tumor": 0.3529
+        },
+        "v1_entropy": 1.0708,
+        "v1_margin": 0.1449,
+        "v2_prediction": "meningioma",
+        "v2_confidence": 0.3738,
+        "v2_probabilities": {
+          "Glioma": 0.1212,
+          "Meningioma": 0.3738,
+          "No Tumor": 0.2784,
+          "Pituitary Tumor": 0.2266
+        },
+        "v2_entropy": 1.316,
+        "v2_margin": 0.0954,
+        "v2_lesion_pixels": 15858,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 35.54,
+          "std_intensity": 48.76,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Meningioma DNA Methylation Classes & Radiomic Grade Prediction",
+        "artifact_image": null
+      },
+      {
+        "case_id": "HMS-OASIS-P040",
+        "ground_truth": "pituitary",
+        "ground_truth_display": "Pituitary Tumor",
+        "v1_prediction": "meningioma",
+        "v1_confidence": 0.4766,
+        "v1_probabilities": {
+          "Glioma": 0.0301,
+          "Meningioma": 0.4766,
+          "No Tumor": 0.1085,
+          "Pituitary Tumor": 0.3848
+        },
+        "v1_entropy": 1.0672,
+        "v1_margin": 0.0918,
+        "v2_prediction": "pituitary",
+        "v2_confidence": 0.6159,
+        "v2_probabilities": {
+          "Glioma": 0.0025,
+          "Meningioma": 0.331,
+          "No Tumor": 0.0506,
+          "Pituitary Tumor": 0.6159
+        },
+        "v2_entropy": 0.8302,
+        "v2_margin": 0.2849,
+        "v2_lesion_pixels": 21244,
+        "domain_shift": {
+          "is_domain_shifted": false,
+          "mean_intensity": 32.21,
+          "std_intensity": 39.39,
+          "status": "STANDARD_DOMAIN",
+          "reasons": [
+            "Intensity profile matches standard training baseline"
+          ]
+        },
+        "rag_top_concept": "Pituitary Adenoma / PitNET Diagnosis, Sellar Anatomy & Multimodal Management",
+        "artifact_image": null
+      }
+    ]
+  },
+  "telemetry": {
+    "timestamp": "2026-08-21T20:47:03.089092",
+    "gpu_name": "NVIDIA GeForce GTX 1650",
+    "tensorflow_device": "/job:localhost/replica:0/task:0/device:GPU:0",
+    "vram_total_mb": 4096.0,
+    "vram_used_mb": 2319.0,
+    "total_evaluated_cases": 80
+  }
+}

@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Model Checkpoints & Logs
+saved_models/
+logs/
+results/
+*.h5
+*.keras
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+desktop.ini
+Thumbs.db

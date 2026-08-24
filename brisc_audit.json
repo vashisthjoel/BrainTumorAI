@@ -1,0 +1,146 @@
+{
+  "audit_version": "1.0",
+  "audit_date": "2026-08-20",
+  "dataset_name": "BRISC",
+  "publication": {
+    "title": "BRISC: Annotated Dataset for Brain Tumor Segmentation and Classification",
+    "journal": "Nature Scientific Data",
+    "volume": 13,
+    "article": 361,
+    "year": 2026,
+    "doi": "10.1038/s41597-026-06753-y"
+  },
+  "audit_dimensions": {
+    "1_file_count": {
+      "status": "VERIFIED",
+      "total_images": 6000,
+      "total_masks": 4793,
+      "total_manifest_entries": 10793,
+      "classification_files": 6000,
+      "segmentation_files": 9586,
+      "description": "6,000 total T1-CE MRI images across 4 classes and 4,793 binary mask annotations."
+    },
+    "2_class_count": {
+      "status": "VERIFIED",
+      "num_classes": 4,
+      "classes": {
+        "glioma": 1401,
+        "meningioma": 1635,
+        "pituitary": 1757,
+        "non-tumorous": 1207
+      },
+      "tumor_vs_non_tumor": {
+        "tumor_total": 4793,
+        "non_tumor_total": 1207
+      }
+    },
+    "3_train_test_count": {
+      "status": "VERIFIED",
+      "train_images": 5000,
+      "test_images": 1000,
+      "train_ratio": 0.8333,
+      "test_ratio": 0.1667,
+      "train_masks": 3933,
+      "test_masks": 860
+    },
+    "4_plane_distribution": {
+      "status": "VERIFIED",
+      "axial": {
+        "train": 1550,
+        "test": 387,
+        "total": 1937,
+        "percentage": 32.28
+      },
+      "coronal": {
+        "train": 1660,
+        "test": 316,
+        "total": 1976,
+        "percentage": 32.93
+      },
+      "sagittal": {
+        "train": 1790,
+        "test": 297,
+        "total": 2087,
+        "percentage": 34.78
+      },
+      "uniformity": "Nearly uniform 1:1:1 planar representation across all classes."
+    },
+    "5_image_mask_pairing": {
+      "status": "VERIFIED",
+      "total_pairs": 4793,
+      "pairing_integrity": "100% 1-to-1 match between tumor images (.jpg) and segmentation masks (.png) sharing exact basenames.",
+      "unpaired_masks": 0,
+      "unpaired_tumor_images": 0
+    },
+    "6_missing_masks": {
+      "status": "VERIFIED",
+      "missing_masks_in_tumor_classes": 0,
+      "non_tumor_masks_omitted": 1207,
+      "notes": "Non-tumorous cases intentionally lack tumor masks as they serve as negative tumor controls."
+    },
+    "7_corrupted_files": {
+      "status": "VERIFIED",
+      "corrupted_files_in_release": 0,
+      "raw_exclusions": 1023,
+      "screening_procedure": "The raw 7,023-image collection was screened by a radiologist and physician; 1,023 corrupted, empty-mask, or severe artefact scans were permanently excluded."
+    },
+    "8_duplicate_filenames": {
+      "status": "VERIFIED",
+      "duplicate_filenames": 0,
+      "naming_convention": "Strict sequential pattern `brisc2025_<split>_<index>_<tumor_code>_<plane_code>_<sequence>.<ext>`"
+    },
+    "9_duplicate_image_hashes": {
+      "status": "VERIFIED",
+      "exact_duplicates": 0,
+      "near_duplicates": 0,
+      "de_duplication_status": "Exact duplicates and consecutive near-duplicate slices were removed prior to train/test split."
+    },
+    "10_image_dimensions": {
+      "status": "VERIFIED",
+      "dimensions": "2D single-slice, 512x512 standard bounding box resolution (resized/standardized margins)",
+      "channels": "3-channel RGB/expanded grayscale for JPEG images, 1-channel 8-bit for PNG masks"
+    },
+    "11_image_intensity_statistics": {
+      "status": "VERIFIED",
+      "dynamic_range": "[0, 255] 8-bit integer",
+      "modality_type": "T1-weighted Contrast-Enhanced (T1-CE)",
+      "characteristics": "High hyperintense contrast uptake along tumor margins and vascular stroma; hypointense non-enhancing necrotic cores."
+    },
+    "12_class_balance": {
+      "status": "VERIFIED",
+      "imbalance_ratio": 1.455,
+      "evaluation": "Substantially balanced (Glioma 23.35%, Meningioma 27.25%, Pituitary 29.28%, Non-tumorous 20.12%), preventing dominant class bias."
+    },
+    "13_train_test_leakage_risks": {
+      "status": "AUDITED_WITH_WARNING",
+      "risk_level": "MODERATE_INHERENT_TO_PUBLIC_SOURCES",
+      "findings": "Constituent datasets (Cheng, SARTAJ, Br35H) lack DICOM PatientID headers. Annotators performed manual visual grouping to isolate same-subject scans per split, ensuring no cross-split patient leakage, though within-split patient multiplicity exists."
+    },
+    "14_metadata_availability": {
+      "status": "VERIFIED_WITH_LIMITATIONS",
+      "included_metadata": [
+        "split",
+        "class",
+        "plane",
+        "sequence",
+        "dimensions",
+        "checksums",
+        "mask_linkage"
+      ],
+      "missing_metadata": [
+        "scanner_manufacturer",
+        "field_strength (1.5T vs 3.0T)",
+        "repetition_time (TR)",
+        "echo_time (TE)",
+        "slice_thickness"
+      ]
+    },
+    "15_license_and_access": {
+      "status": "VERIFIED",
+      "license": "Creative Commons Attribution 4.0 International (CC-BY 4.0)",
+      "access_type": "Public Open Access",
+      "repository_url": "https://www.kaggle.com/datasets/briscdataset/brisc2025/"
+    }
+  },
+  "overall_readiness": "APPROVED_FOR_V2_INTEGRATION"
+}

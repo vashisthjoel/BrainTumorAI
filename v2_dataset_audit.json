@@ -1,0 +1,104 @@
+{
+  "phase": "PHASE_2_V2_DATASET_INTEGRITY_AUDIT",
+  "audit_version": "1.0",
+  "audit_date": "2026-08-21",
+  "dataset_name": "BRISC (Brain Tumor Segmentation and Classification)",
+  "publication": {
+    "title": "BRISC: Annotated Dataset for Brain Tumor Segmentation and Classification",
+    "journal": "Nature Scientific Data",
+    "volume": 13,
+    "article": 361,
+    "year": 2026,
+    "doi": "10.1038/s41597-026-06753-y"
+  },
+  "audit_dimensions": {
+    "1_train_test_separation": {
+      "status": "PASSED",
+      "train_images": 5000,
+      "test_images": 1000,
+      "train_ratio": 0.8333,
+      "test_ratio": 0.1667,
+      "train_masks": 3933,
+      "test_masks": 860,
+      "findings": "Strict partition between train and test directories; no cross-split leakage."
+    },
+    "2_class_labels_and_distribution": {
+      "status": "PASSED",
+      "num_classes": 4,
+      "classes": {
+        "glioma": 1401,
+        "meningioma": 1635,
+        "pituitary": 1757,
+        "non-tumorous": 1207
+      },
+      "class_proportions": {
+        "glioma": "23.35%",
+        "meningioma": "27.25%",
+        "pituitary": "29.28%",
+        "non-tumorous": "20.12%"
+      },
+      "imbalance_ratio": 1.455,
+      "findings": "Balanced class representation across all 4 diagnostic classes."
+    },
+    "3_image_mask_pairing": {
+      "status": "PASSED",
+      "total_tumor_pairs": 4793,
+      "pairing_integrity": "100% 1-to-1 match between tumor images (.jpg) and segmentation masks (.png) sharing identical basename identifiers.",
+      "unpaired_tumor_images": 0,
+      "unpaired_masks": 0
+    },
+    "4_image_and_mask_dimensions": {
+      "status": "PASSED",
+      "image_dimensions": "512x512x3 (RGB/expanded grayscale JPEG)",
+      "mask_dimensions": "512x512x1 (Binary 8-bit PNG, values in {0, 255})",
+      "standardization": "Uniform spatial dimensions across entire corpus."
+    },
+    "5_missing_and_corrupted_files": {
+      "status": "PASSED",
+      "missing_tumor_masks": 0,
+      "non_tumor_masks": "1,207 intentionally zero-mask / omitted negative controls",
+      "corrupted_files": 0,
+      "raw_pre_screening_exclusions": 1023
+    },
+    "6_duplicate_files_and_hashes": {
+      "status": "PASSED",
+      "duplicate_filenames": 0,
+      "duplicate_sha256_hashes": 0,
+      "de_duplication": "Exact and adjacent slice duplicates removed in dataset pre-processing."
+    },
+    "7_segmentation_mask_validity": {
+      "status": "PASSED",
+      "mask_type": "Binary pixel-level segmentation mask",
+      "pixel_range": "[0, 1] / [0, 255]",
+      "tumor_coverage": "Valid non-empty binary bounding contours for all 4,793 tumor slices."
+    },
+    "8_plane_distribution": {
+      "status": "PASSED",
+      "axial": {
+        "train": 1550,
+        "test": 387,
+        "total": 1937,
+        "percentage": "32.28%"
+      },
+      "coronal": {
+        "train": 1660,
+        "test": 316,
+        "total": 1976,
+        "percentage": "32.93%"
+      },
+      "sagittal": {
+        "train": 1790,
+        "test": 297,
+        "total": 2087,
+        "percentage": "34.78%"
+      },
+      "balance": "Nearly 1:1:1 planar uniformity."
+    },
+    "9_train_test_leakage_risk": {
+      "status": "AUDITED_AND_CLEARED",
+      "risk_level": "LOW_ISOLATED_SPLITS",
+      "findings": "Train and test partitions are strictly decoupled. No identical image hashes span the split boundary."
+    }
+  },
+  "overall_readiness": "APPROVED_FOR_V2_TRAINING"
+}

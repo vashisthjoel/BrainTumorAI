@@ -1,0 +1,17 @@
+filename,rel_path,ground_truth,v1_status,v1_latency_ms,v1_prediction,v1_confidence,v1_prob_glioma,v1_prob_meningioma,v1_prob_notumor,v1_prob_pituitary,v2_status,v2_latency_ms,v2_prediction,v2_confidence,v2_prob_glioma,v2_prob_meningioma,v2_prob_notumor,v2_prob_pituitary,v2_lesion_detected,v2_lesion_mask_pixels,v2_lesion_area_pct,v2_entropy,v2_margin,v2_reliability,v2_domain_shift,v2_mean_intensity,v2_std_intensity,total_latency_ms,success
+Te-me_0240.jpg,meningioma\Te-me_0240.jpg,meningioma,0,32043.84,,0.0,0.0,0.0,0.0,0.0,0,32041.15,,0.0,0.0,0.0,0.0,0.0,False,0,0.0,0.0,0.0,,False,0.0,0.0,64084.99,False
+Te-me_0241.jpg,meningioma\Te-me_0241.jpg,meningioma,0,32061.28,,0.0,0.0,0.0,0.0,0.0,0,32066.2,,0.0,0.0,0.0,0.0,0.0,False,0,0.0,0.0,0.0,,False,0.0,0.0,64127.48,False
+Te-me_0242.jpg,meningioma\Te-me_0242.jpg,meningioma,0,32040.36,,0.0,0.0,0.0,0.0,0.0,0,32050.23,,0.0,0.0,0.0,0.0,0.0,False,0,0.0,0.0,0.0,,False,0.0,0.0,64090.58,False
+Te-me_0243.jpg,meningioma\Te-me_0243.jpg,meningioma,0,32047.8,,0.0,0.0,0.0,0.0,0.0,0,32029.5,,0.0,0.0,0.0,0.0,0.0,False,0,0.0,0.0,0.0,,False,0.0,0.0,64077.3,False
+Te-me_0244.jpg,meningioma\Te-me_0244.jpg,meningioma,0,32046.99,,0.0,0.0,0.0,0.0,0.0,0,32039.42,,0.0,0.0,0.0,0.0,0.0,False,0,0.0,0.0,0.0,,False,0.0,0.0,64086.41,False
+Te-me_0245.jpg,meningioma\Te-me_0245.jpg,meningioma,0,32040.78,,0.0,0.0,0.0,0.0,0.0,0,32047.72,,0.0,0.0,0.0,0.0,0.0,False,0,0.0,0.0,0.0,,False,0.0,0.0,64088.5,False
+Te-me_0246.jpg,meningioma\Te-me_0246.jpg,meningioma,0,32038.38,,0.0,0.0,0.0,0.0,0.0,0,32042.21,,0.0,0.0,0.0,0.0,0.0,False,0,0.0,0.0,0.0,,False,0.0,0.0,64080.59,False
+Te-me_0247.jpg,meningioma\Te-me_0247.jpg,meningioma,0,32042.51,,0.0,0.0,0.0,0.0,0.0,0,32055.59,,0.0,0.0,0.0,0.0,0.0,False,0,0.0,0.0,0.0,,False,0.0,0.0,64098.1,False
+Te-me_0248.jpg,meningioma\Te-me_0248.jpg,meningioma,0,32045.98,,0.0,0.0,0.0,0.0,0.0,0,32071.49,,0.0,0.0,0.0,0.0,0.0,False,0,0.0,0.0,0.0,,False,0.0,0.0,64117.47,False
+Te-me_0249.jpg,meningioma\Te-me_0249.jpg,meningioma,0,32040.89,,0.0,0.0,0.0,0.0,0.0,0,32047.24,,0.0,0.0,0.0,0.0,0.0,False,0,0.0,0.0,0.0,,False,0.0,0.0,64088.13,False
+Te-me_0250.jpg,meningioma\Te-me_0250.jpg,meningioma,0,32044.39,,0.0,0.0,0.0,0.0,0.0,0,32042.77,,0.0,0.0,0.0,0.0,0.0,False,0,0.0,0.0,0.0,,False,0.0,0.0,64087.16,False
+Te-me_0251.jpg,meningioma\Te-me_0251.jpg,meningioma,0,32047.57,,0.0,0.0,0.0,0.0,0.0,0,32043.19,,0.0,0.0,0.0,0.0,0.0,False,0,0.0,0.0,0.0,,False,0.0,0.0,64090.76,False
+Te-me_0252.jpg,meningioma\Te-me_0252.jpg,meningioma,0,32047.49,,0.0,0.0,0.0,0.0,0.0,0,32045.87,,0.0,0.0,0.0,0.0,0.0,False,0,0.0,0.0,0.0,,False,0.0,0.0,64093.36,False
+Te-me_0253.jpg,meningioma\Te-me_0253.jpg,meningioma,0,32042.68,,0.0,0.0,0.0,0.0,0.0,0,32045.82,,0.0,0.0,0.0,0.0,0.0,False,0,0.0,0.0,0.0,,False,0.0,0.0,64088.5,False
+Te-me_0254.jpg,meningioma\Te-me_0254.jpg,meningioma,0,32042.24,,0.0,0.0,0.0,0.0,0.0,0,32033.34,,0.0,0.0,0.0,0.0,0.0,False,0,0.0,0.0,0.0,,False,0.0,0.0,64075.58,False
+Te-me_0255.jpg,meningioma\Te-me_0255.jpg,meningioma,0,32047.92,,0.0,0.0,0.0,0.0,0.0,0,32046.8,,0.0,0.0,0.0,0.0,0.0,False,0,0.0,0.0,0.0,,False,0.0,0.0,64094.71,False

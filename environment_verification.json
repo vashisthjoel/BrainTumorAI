@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-08-21T08:54:45.752622",
+  "verification_status": "PASSED",
+  "wsl2": true,
+  "python_version": "3.12.13",
+  "python_executable": "/home/hp/tf-gpu312/bin/python",
+  "tensorflow_version": "2.21.0",
+  "cuda_version": "12.5.1",
+  "cudnn_version": "9",
+  "driver_version": "592.82",
+  "gpu_name": "NVIDIA GeForce GTX 1650",
+  "gpu_vram_total_mb": 4096.0,
+  "gpu_vram_used_nvidia_smi_mb": 93.0,
+  "tensorflow_gpu_device": "/physical_device:GPU:0",
+  "tensorflow_logical_device": "/device:GPU:0",
+  "tensorflow_vram_current_mb": 12.0,
+  "tensorflow_vram_peak_mb": 16.0,
+  "gpu_matrix_op_latency_ms": 62.25
+}

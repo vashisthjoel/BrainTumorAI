@@ -1,0 +1,37 @@
+{
+  "phase": "PHASE_3_V2_LABEL_LEAKAGE_AUDIT",
+  "audit_version": "1.0",
+  "audit_date": "2026-08-21",
+  "audit_verdict": "PASSED_WITH_MANDATED_DESIGN_CONSTRAINTS",
+  "leakage_vectors_evaluated": {
+    "1_ground_truth_label_injection": {
+      "status": "ELIMINATED",
+      "risk": "Feeding target class label (e.g., 'glioma') to BM25 query during training/inference.",
+      "remediation": "Prohibited. The knowledge input embedding is generated purely from class-agnostic modality/differential corpus queries."
+    },
+    "2_filename_and_path_leakage": {
+      "status": "ELIMINATED",
+      "risk": "Extracting tumor name from filepath or directory (e.g., 'Training/glioma/xxx.jpg').",
+      "remediation": "Data loader strips all path strings and passes strictly raw normalized image tensors to the pipeline."
+    },
+    "3_segmentation_derived_label_leakage": {
+      "status": "ELIMINATED",
+      "risk": "Using ground-truth mask area/presence to infer whether class is 'notumor'.",
+      "remediation": "Ground-truth masks are used solely as optimization targets in multi-task loss ($L_{seg}$), never as model inputs."
+    },
+    "4_inference_time_validity": {
+      "status": "VERIFIED",
+      "design": "At inference time on an unlabelled external MRI slice, the system constructs a modality-level differential knowledge embedding representing the comprehensive brain tumor knowledge catalog (21 statements, 53 papers, 16 authoritative sources) without requiring or assuming any prior diagnostic label."
+    }
+  },
+  "knowledge_representation_specification": {
+    "embedding_dimension": 384,
+    "source_catalog": {
+      "medical_statements": 21,
+      "research_papers": 53,
+      "authoritative_sources": 16
+    },
+    "query_strategy": "Class-Agnostic Differential Brain MRI Diagnostic Corpus Query ('brain mri contrast-enhanced intracranial neoplasm differential diagnostic features')",
+    "guarantee": "Zero target label leakage across train, val, test, and external inference."
+  }
+}
